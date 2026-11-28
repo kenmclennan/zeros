@@ -3,7 +3,7 @@ import { equipmentTable } from "./tables/equipment.js";
 
 export type Alignment = "lawful" | "neutral" | "chaotic";
 
-const equipmentSides = 24;
+const equipmentSides = 100;
 const moneyDice = 5;
 const moneySides = 12;
 const alignmentSides = 6;

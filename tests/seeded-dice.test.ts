@@ -43,7 +43,7 @@ describe("seeded dice", () => {
           "die": 4,
           "table": "I",
         },
-        "equipment": "Empty chest",
+        "equipment": "Empty flask of hammered copper",
         "experience": 0,
         "features": [
           {
@@ -135,7 +135,7 @@ describe("seeded dice", () => {
           "die": 4,
           "table": "I",
         },
-        "equipment": "Tallow candle",
+        "equipment": "10' chain with links scaled like a serpent",
         "experience": 0,
         "features": [
           {
@@ -204,7 +204,7 @@ describe("seeded dice", () => {
       30,
       4,
       79,
-      24,
+      100,
       12,
       12,
       12,
