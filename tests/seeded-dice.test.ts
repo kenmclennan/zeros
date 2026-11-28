@@ -79,7 +79,7 @@ describe("seeded dice", () => {
         },
         "occupation": {
           "name": "Philosopher",
-          "tradeGoods": "Wax tablet & stylus",
+          "tradeGoods": "Wax tablet & bronze stylus",
           "weapon": {
             "damage": "1d4",
             "fightsAs": "Staff",
@@ -171,7 +171,7 @@ describe("seeded dice", () => {
         },
         "occupation": {
           "name": "Vizier's Servant",
-          "tradeGoods": "Bronze seal of office",
+          "tradeGoods": "Bronze seal of office bearing a jackal's head",
           "weapon": {
             "damage": "1d4",
             "fightsAs": "Dagger",

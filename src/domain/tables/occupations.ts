@@ -14,7 +14,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Acolyte of Forgotten Gods",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "Bone prayer beads",
+    tradeGoods: "Prayer beads of carved black bone",
   },
   {
     from: 3,
@@ -22,7 +22,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Alchemist",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Flask of corrosive acid",
+    tradeGoods: "Flask of acid that smokes when shaken",
   },
   {
     from: 5,
@@ -30,7 +30,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Astrologer",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Star chart on papyrus",
+    tradeGoods: "Star chart painted on cracked papyrus",
   },
   {
     from: 7,
@@ -38,7 +38,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Barbarian (Northerner)",
     weapon: "Axe",
     fightsAs: "Handaxe",
-    tradeGoods: "Bear-hide cloak",
+    tradeGoods: "Cloak of white bear-hide",
   },
   {
     from: 9,
@@ -46,7 +46,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Barbarian (Steppe Nomad)",
     weapon: "Scimitar (longsword)",
     fightsAs: "Longsword",
-    tradeGoods: "Horsehair cloak",
+    tradeGoods: "Cloak of braided horsehair",
   },
   {
     from: 11,
@@ -54,7 +54,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Barbarian (Jungle Hunter)",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Leopard-hide cloak",
+    tradeGoods: "Cloak of black leopard-hide",
   },
   {
     from: 13,
@@ -62,7 +62,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Bathhouse Attendant",
     weapon: "Razor (dagger)",
     fightsAs: "Dagger",
-    tradeGoods: "Scented oils",
+    tradeGoods: "Jars of oil scented with musk and myrrh",
   },
   {
     from: 14,
@@ -70,7 +70,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Bronze Smith's Apprentice",
     weapon: "Hammer (club)",
     fightsAs: "Club",
-    tradeGoods: "Bronze tongs",
+    tradeGoods: "Bronze tongs, scorched black",
   },
   {
     from: 15,
@@ -78,7 +78,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Charioteer",
     weapon: "Javelin",
     fightsAs: "Javelin",
-    tradeGoods: "Whip",
+    tradeGoods: "Whip with a braided ivory handle",
   },
   {
     from: 16,
@@ -94,7 +94,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Entertainer (Dancer/Actor)",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Painted mask",
+    tradeGoods: "Painted mask of a leering demon",
   },
   {
     from: 18,
@@ -110,7 +110,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Desert Nomad",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Water skin",
+    tradeGoods: "Water skin of tanned gazelle-hide",
   },
   {
     from: 21,
@@ -126,7 +126,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Fisher from the Delta",
     weapon: "Net (club)",
     fightsAs: "Club",
-    tradeGoods: "Jar of salted fish",
+    tradeGoods: "Jar of salted eels",
   },
   {
     from: 24,
@@ -134,7 +134,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Herbalist",
     weapon: "Knife (dagger)",
     fightsAs: "Dagger",
-    tradeGoods: "Bundle of dried herbs",
+    tradeGoods: "Bundle of dried herbs tied with red thread",
   },
   {
     from: 26,
@@ -142,7 +142,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Pilgrim",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "Cheap wooden idol",
+    tradeGoods: "Cheap wooden idol of a pot-bellied god",
   },
   {
     from: 27,
@@ -150,7 +150,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Jewel Merchant",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Tiny carved gem",
+    tradeGoods: "Tiny gem carved as a scarab",
   },
   {
     from: 29,
@@ -158,7 +158,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Lotus-Eater",
     weapon: "Razor (dagger)",
     fightsAs: "Dagger",
-    tradeGoods: "Pouch of lotus leaves",
+    tradeGoods: "Pouch of crushed purple lotus leaves",
   },
   {
     from: 30,
@@ -166,7 +166,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Merchant of Spices",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Sack of rare incense",
+    tradeGoods: "Sack of incense that burns with green smoke",
   },
   {
     from: 32,
@@ -174,7 +174,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Oracle",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Sheep",
+    tradeGoods: "Black sheep with gilded horns",
   },
   {
     from: 33,
@@ -182,7 +182,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Outlaw",
     weapon: "Short sword",
     fightsAs: "Short sword",
-    tradeGoods: "Hooded cloak",
+    tradeGoods: "Hooded cloak patched from stolen silks",
   },
   {
     from: 34,
@@ -190,7 +190,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Philosopher",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "Wax tablet & stylus",
+    tradeGoods: "Wax tablet & bronze stylus",
   },
   {
     from: 35,
@@ -206,7 +206,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Pit-Fighter",
     weapon: "Short sword",
     fightsAs: "Short sword",
-    tradeGoods: "Silver ring",
+    tradeGoods: "Silver ring shaped like a coiled scorpion",
   },
   {
     from: 38,
@@ -214,7 +214,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Porter",
     weapon: "Club",
     fightsAs: "Club",
-    tradeGoods: "Reed basket",
+    tradeGoods: "Reed basket big enough to hide in",
   },
   {
     from: 40,
@@ -222,7 +222,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Potter",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Clay jug",
+    tradeGoods: "Clay jug painted with leaping fish",
   },
   {
     from: 42,
@@ -230,7 +230,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Sailor of the Inland Sea",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Coiled rope",
+    tradeGoods: "Coil of rope knotted with sailors' charms",
   },
   {
     from: 44,
@@ -238,7 +238,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Goat Herder",
     weapon: "Sling",
     fightsAs: "Sling",
-    tradeGoods: "Goat",
+    tradeGoods: "One-horned goat",
   },
   {
     from: 47,
@@ -254,7 +254,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Soldier of the City-State",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Bronze shield",
+    tradeGoods: "Bronze shield embossed with a lion",
   },
   {
     from: 50,
@@ -278,7 +278,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Street Magician",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "Painted wooden idol",
+    tradeGoods: "Wooden idol with eyes that seem to blink",
   },
   {
     from: 53,
@@ -286,7 +286,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Temple Scribe",
     weapon: "Stylus (dart)",
     fightsAs: "Dart",
-    tradeGoods: "Scroll of omens",
+    tradeGoods: "Scroll of omens in a bone tube",
   },
   {
     from: 54,
@@ -294,7 +294,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Thief of the Bazaar",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Small locked coffer",
+    tradeGoods: "Small locked coffer that rattles",
   },
   {
     from: 55,
@@ -302,7 +302,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Tomb-Robber",
     weapon: "Pick (handaxe)",
     fightsAs: "Handaxe",
-    tradeGoods: "50' rope",
+    tradeGoods: "50' rope knotted every arm's length",
   },
   {
     from: 56,
@@ -310,7 +310,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Street Bravo",
     weapon: "Club (brass knuckles)",
     fightsAs: "Club",
-    tradeGoods: "Bag of teeth",
+    tradeGoods: "Bag of other men's teeth",
   },
   {
     from: 57,
@@ -318,7 +318,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Urchin of the Bazaar",
     weapon: "Stick (club)",
     fightsAs: "Club",
-    tradeGoods: "Begging bowl",
+    tradeGoods: "Begging bowl made from a turtle shell",
   },
   {
     from: 58,
@@ -326,7 +326,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Vintner",
     weapon: "Club",
     fightsAs: "Club",
-    tradeGoods: "Jug of strong wine",
+    tradeGoods: "Jug of purple wine thick as blood",
   },
   {
     from: 59,
@@ -334,7 +334,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Water-Bearer",
     weapon: "Club",
     fightsAs: "Club",
-    tradeGoods: "Large clay jar",
+    tradeGoods: "Large clay jar sealed with a goddess's face",
   },
   {
     from: 60,
@@ -342,7 +342,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Weaver",
     weapon: "Knife (dagger)",
     fightsAs: "Dagger",
-    tradeGoods: "2 yards of fine cloth",
+    tradeGoods: "2 yards of cloth woven with gold thread",
   },
   {
     from: 61,
@@ -350,7 +350,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Witch's Apprentice",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Small grimoire",
+    tradeGoods: "Small grimoire bound in toad-skin",
   },
   {
     from: 62,
@@ -358,7 +358,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Woodcutter",
     weapon: "Axe",
     fightsAs: "Handaxe",
-    tradeGoods: "Bundle of firewood",
+    tradeGoods: "Bundle of sweet-smelling cedar",
   },
   {
     from: 63,
@@ -366,7 +366,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Astrologer's Assistant",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "Bronze astrolabe",
+    tradeGoods: "Bronze astrolabe engraved with strange stars",
   },
   {
     from: 64,
@@ -374,7 +374,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Beast Trainer",
     weapon: "Whip",
     fightsAs: "Whip",
-    tradeGoods: "Trained monkey",
+    tradeGoods: "Trained monkey in a little red vest",
   },
   {
     from: 65,
@@ -382,7 +382,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Brickmaker",
     weapon: "Club",
     fightsAs: "Club",
-    tradeGoods: "Mud brick",
+    tradeGoods: "Mud brick stamped with a king's name",
   },
   {
     from: 66,
@@ -390,7 +390,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Caravan Guard",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Bag of rare spices",
+    tradeGoods: "Bag of spices that make the eyes water",
   },
   {
     from: 67,
@@ -398,7 +398,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Copper Miner",
     weapon: "Pick (as club)",
     fightsAs: "Club",
-    tradeGoods: "Clay oil lamp",
+    tradeGoods: "Clay oil lamp shaped like a squatting toad, light spilling from its bulging eyes",
   },
   {
     from: 68,
@@ -406,7 +406,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Headsman",
     weapon: "Executioners Sword (2H)",
     fightsAs: "Two-handed sword",
-    tradeGoods: "Hideous mask",
+    tradeGoods: "Hideous mask with a grinning iron jaw",
   },
   {
     from: 69,
@@ -414,7 +414,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Tracker",
     weapon: "Bow (short)",
     fightsAs: "Shortbow",
-    tradeGoods: "Hyena pelt",
+    tradeGoods: "Hyena pelt, head still attached",
   },
   {
     from: 70,
@@ -422,7 +422,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Dune Nomad",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Water skin",
+    tradeGoods: "Water skin hung with blue tassels",
   },
   {
     from: 71,
@@ -430,7 +430,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Farmer (Barley)",
     weapon: "Pitchfork (spear)",
     fightsAs: "Spear",
-    tradeGoods: "Sack of grain",
+    tradeGoods: "Sack of barley with a mouse in it",
   },
   {
     from: 72,
@@ -438,7 +438,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Fisher of the Reeds",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Reed basket of fish",
+    tradeGoods: "Reed basket of dried river-crabs",
   },
   {
     from: 73,
@@ -446,7 +446,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Foreign Mercenary",
     weapon: "Longsword",
     fightsAs: "Longsword",
-    tradeGoods: "Hide armor",
+    tradeGoods: "Hide armor of patched crocodile-skin",
   },
   {
     from: 74,
@@ -454,7 +454,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Mourner",
     weapon: "Club",
     fightsAs: "Club",
-    tradeGoods: "Torn clothing",
+    tradeGoods: "Torn mourning clothes smeared with ash",
   },
   {
     from: 75,
@@ -470,7 +470,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Lotus Cult Novice",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Pouch of lotus dust",
+    tradeGoods: "Pouch of glittering blue lotus dust",
   },
   {
     from: 77,
@@ -478,7 +478,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Street Seller",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Basket of dates",
+    tradeGoods: "Basket of honeyed dates",
   },
   {
     from: 78,
@@ -494,7 +494,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Noble's Bastard",
     weapon: "Short sword",
     fightsAs: "Short sword",
-    tradeGoods: "Jeweled brooch (worth 10 gp)",
+    tradeGoods: "Jeweled peacock brooch (worth 10 gp)",
   },
   {
     from: 80,
@@ -502,7 +502,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Oil Merchant",
     weapon: "Club",
     fightsAs: "Club",
-    tradeGoods: "Amphora of lamp oil",
+    tradeGoods: "Amphora of lamp oil sealed with pitch",
   },
   {
     from: 81,
@@ -510,7 +510,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Litter bearer",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "Scented veil",
+    tradeGoods: "Silk veil scented with jasmine",
   },
   {
     from: 82,
@@ -518,7 +518,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Perfumer",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Bottle of scented oil",
+    tradeGoods: "Bottle of oil that smells of crushed roses",
   },
   {
     from: 83,
@@ -526,7 +526,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Sandal Maker",
     weapon: "Awl (dagger)",
     fightsAs: "Dagger",
-    tradeGoods: "Pair of sandals",
+    tradeGoods: "Pair of sandals with gilded thongs",
   },
   {
     from: 84,
@@ -534,7 +534,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Philosopher's Student",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "Clay tablet of maxims",
+    tradeGoods: "Clay tablet of rude maxims",
   },
   {
     from: 85,
@@ -542,7 +542,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Soothsayer",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Animal bones (divination)",
+    tradeGoods: "Vulture bones for casting fortunes",
   },
   {
     from: 86,
@@ -550,7 +550,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Stone Idol Porter",
     weapon: "Club",
     fightsAs: "Club",
-    tradeGoods: "Rope harness",
+    tradeGoods: "Rope harness that once dragged a giant idol",
   },
   {
     from: 87,
@@ -558,7 +558,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Storyteller",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Clay tablets of myths",
+    tradeGoods: "Clay tablets of myths about a sunken city",
   },
   {
     from: 88,
@@ -566,7 +566,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Temple Guard",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Bronze helm",
+    tradeGoods: "Bronze helm with a horsehair crest",
   },
   {
     from: 89,
@@ -582,7 +582,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Trader",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Bolt of cloth",
+    tradeGoods: "Bolt of cloth dyed a startling purple",
   },
   {
     from: 91,
@@ -590,7 +590,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Vizier's Servant",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Bronze seal of office",
+    tradeGoods: "Bronze seal of office bearing a jackal's head",
   },
   {
     from: 92,
@@ -598,7 +598,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Wanderer",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Travel cloak",
+    tradeGoods: "Travel cloak dusty from a hundred roads",
   },
   {
     from: 93,
@@ -606,7 +606,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Wine-Soaked Poet",
     weapon: "Dagger",
     fightsAs: "Dagger",
-    tradeGoods: "Bottle of cheap wine",
+    tradeGoods: "Bottle of cheap wine, half drunk",
   },
   {
     from: 95,
@@ -614,7 +614,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Bronze Weaponsmith",
     weapon: "Hammer (club)",
     fightsAs: "Club",
-    tradeGoods: "Bag of charcoal",
+    tradeGoods: "Bag of charcoal from a sacred grove",
   },
   {
     from: 97,
@@ -630,7 +630,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Reed Cutter",
     weapon: "Knife (dagger)",
     fightsAs: "Dagger",
-    tradeGoods: "Bundle of papyrus reeds",
+    tradeGoods: "Bundle of papyrus reeds taller than a man",
   },
   {
     from: 100,

@@ -20,7 +20,7 @@ const golden = `+--------------------------------------------------------------+
 | WEAPON     Staff, 1d4                                        |
 +--------------------------------------------------------------+
 | EQUIPMENT  Empty flask of hammered copper                    |
-| TRADE      Wax tablet & stylus                               |
+| TRADE      Wax tablet & bronze stylus                        |
 | COPPER     29                                                |
 | LANGUAGES  Common (reads and writes)                         |
 +--------------------------------------------------------------+
