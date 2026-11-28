@@ -34,7 +34,7 @@ Languages: Common (reads and writes)
 XP: 0
 
 Markeen the Truthful - male, Lawful Fisher of the Reeds
-Features: shoulders hunched; huge, knotted knuckles
+Features: hunches like a vulture; huge, knotted knuckles
 STR 13 (+1)  AGI  6 (-1)  STA  8 (-1)
 PER  7 (-1)  INT 11 (+0)  LCK 13 (+1)
 HP 1  AC 9  Init -1  Speed 30
