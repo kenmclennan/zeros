@@ -40,7 +40,7 @@ describe("description", () => {
     const dice = scriptedDice(values);
     const features = rollFeatures(dice, "male", abilitiesWith({ agility: 1 }));
     expect(features.map((f) => f.feature)).toEqual([
-      "strong white teeth",
+      "a wide grin flashing several gold teeth",
       "keeps one hand near their weapon",
     ]);
     expect(features.map((f) => f.category)).toEqual(["Face", "Habit"]);
