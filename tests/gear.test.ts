@@ -9,10 +9,16 @@ function roll(tail: number[], options?: Parameters<typeof rollZero>[1]) {
 
 describe("gear", () => {
   it("equipment money and alignment", () => {
-    expect(roll([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 100]).zero.equipment).toBe("Leather satchel");
-    expect(roll([1, 24, 1, 1, 1, 1, 1, 1, 1, 1, 100]).zero.equipment).toBe("Waterskin");
-    expect(roll([1, 3, 1, 1, 1, 1, 1, 1, 1, 1, 100]).zero.equipment).toBe("10' chain");
-    expect(equipmentTable).toHaveLength(24);
+    expect(roll([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 100]).zero.equipment).toBe(
+      "Satchel of cracked red leather",
+    );
+    expect(roll([1, 100, 1, 1, 1, 1, 1, 1, 1, 1, 100]).zero.equipment).toBe(
+      "String of garlic and dried chillies",
+    );
+    expect(roll([1, 7, 1, 1, 1, 1, 1, 1, 1, 1, 100]).zero.equipment).toBe(
+      "10' chain with links scaled like a serpent",
+    );
+    expect(equipmentTable).toHaveLength(100);
 
     expect(roll([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 100]).zero.money.copper).toBe(5);
     expect(roll([1, 1, 12, 12, 12, 12, 12, 1, 1, 1, 100]).zero.money.copper).toBe(60);
@@ -25,7 +31,7 @@ describe("gear", () => {
     const fixed = roll([1, 1, 1, 1, 1, 1, 1, 1, 1, 100], { alignment: "chaotic" });
     expect(fixed.zero.alignment).toBe("chaotic");
     expect(fixed.dice.sidesAsked.slice(20)).toEqual([
-      79, 24, 12, 12, 12, 12, 12, 2, 100, 100, 10, 20, 10, 20,
+      79, 100, 12, 12, 12, 12, 12, 2, 100, 100, 10, 20, 10, 20,
     ]);
     expect(fixed.dice.consumed()).toBe(34);
   });

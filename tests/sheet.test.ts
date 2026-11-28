@@ -19,7 +19,7 @@ const golden = `+--------------------------------------------------------------+
 | ATTACK     Melee +0    Missile +1                            |
 | WEAPON     Staff, 1d4                                        |
 +--------------------------------------------------------------+
-| EQUIPMENT  Empty chest                                       |
+| EQUIPMENT  Empty flask of hammered copper                    |
 | TRADE      Wax tablet & stylus                               |
 | COPPER     29                                                |
 | LANGUAGES  Common (reads and writes)                         |

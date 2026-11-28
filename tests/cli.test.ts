@@ -28,7 +28,7 @@ Saves: Ref +1  Fort +0  Will +0
 Lucky roll: 12 (-2) Born in a smuggler's tunnel: Find secret doors
 Weapon: Staff, 1d4
 Trade goods: Wax tablet & stylus
-Equipment: Empty chest
+Equipment: Empty flask of hammered copper
 Copper: 29
 Languages: Common (reads and writes)
 XP: 0
@@ -43,7 +43,7 @@ Saves: Ref -1  Fort -1  Will -1
 Lucky roll: 13 (+1) Seventh child of a witch: Spellcasting rolls
 Weapon: Spear, 1d8
 Trade goods: Reed basket of fish
-Equipment: Torch
+Equipment: Pouch of jagged bone caltrops
 Copper: 56
 Languages: Common (reads and writes)
 XP: 0
