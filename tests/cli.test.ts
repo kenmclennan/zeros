@@ -27,7 +27,7 @@ Attack: melee +0, missile +1
 Saves: Ref +1  Fort +0  Will +0
 Lucky roll: 12 (-2) Born in a smuggler's tunnel: Find secret doors
 Weapon: Staff, 1d4
-Trade goods: Wax tablet & stylus
+Trade goods: Wax tablet & bronze stylus
 Equipment: Empty flask of hammered copper
 Copper: 29
 Languages: Common (reads and writes)
@@ -42,7 +42,7 @@ Attack: melee +1, missile -1
 Saves: Ref -1  Fort -1  Will -1
 Lucky roll: 13 (+1) Seventh child of a witch: Spellcasting rolls
 Weapon: Spear, 1d8
-Trade goods: Reed basket of fish
+Trade goods: Reed basket of dried river-crabs
 Equipment: Pouch of jagged bone caltrops
 Copper: 56
 Languages: Common (reads and writes)
