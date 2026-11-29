@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createSeededDice } from "../src/adapters/seeded-dice.js";
-import { pickAllowed, rollFeatures } from "../src/domain/description.js";
+import { rollFeatures } from "../src/domain/description.js";
 import {
   type AbilityName,
   type AbilityScore,
@@ -8,6 +8,7 @@ import {
   descriptionTables,
   rollZero,
 } from "../src/domain/index.js";
+import { pickAllowed } from "../src/domain/pick-allowed.js";
 import { scriptedDice } from "./helpers.js";
 
 function table(implies: (string | undefined)[]): { text: string; implies?: "STR+" | "STR-" }[] {
@@ -25,6 +26,7 @@ function abilitiesWith(
 }
 
 const neutral = abilitiesWith();
+const unimplied = (feature: { implies?: string }) => feature.implies === undefined;
 const strong = abilitiesWith({ strength: 1, agility: 1, stamina: 1, intelligence: 1 });
 const weak = abilitiesWith({ strength: -1, agility: -1, stamina: -1, intelligence: -1 });
 
@@ -100,24 +102,24 @@ describe("description", () => {
 
   it("returns the rolled entry when it is allowed", () => {
     const features = table([undefined, "STR+", undefined, undefined]);
-    expect(pickAllowed(features, 3, neutral)?.text).toBe("e2");
+    expect(pickAllowed(features, 3, unimplied)?.text).toBe("e2");
   });
 
   it("maps the first and second disallowed entries to the first and second allowed entries", () => {
     const features = table(["STR+", undefined, "STR+", undefined, undefined]);
-    expect(pickAllowed(features, 1, neutral)?.text).toBe("e1");
-    expect(pickAllowed(features, 3, neutral)?.text).toBe("e3");
+    expect(pickAllowed(features, 1, unimplied)?.text).toBe("e1");
+    expect(pickAllowed(features, 3, unimplied)?.text).toBe("e3");
   });
 
   it("wraps the mapping when there are more disallowed than allowed entries", () => {
     const features = table(["STR+", "STR+", "STR+", undefined, undefined]);
-    expect(pickAllowed(features, 1, neutral)?.text).toBe("e3");
-    expect(pickAllowed(features, 2, neutral)?.text).toBe("e4");
-    expect(pickAllowed(features, 3, neutral)?.text).toBe("e3");
+    expect(pickAllowed(features, 1, unimplied)?.text).toBe("e3");
+    expect(pickAllowed(features, 2, unimplied)?.text).toBe("e4");
+    expect(pickAllowed(features, 3, unimplied)?.text).toBe("e3");
   });
 
   it("returns nothing when no entry is allowed", () => {
-    expect(pickAllowed(table(["STR+", "STR+"]), 1, neutral)).toBeUndefined();
+    expect(pickAllowed(table(["STR+", "STR+"]), 1, unimplied)).toBeUndefined();
   });
 
   it("gives no allowed entry more than its share of the 20 rolls", () => {
@@ -128,7 +130,7 @@ describe("description", () => {
     const allowedCount = tags.filter((t) => t === undefined).length;
     const received = new Map<string, number>();
     for (let rolled = 1; rolled <= 20; rolled++) {
-      const text = pickAllowed(features, rolled, neutral)?.text ?? "";
+      const text = pickAllowed(features, rolled, unimplied)?.text ?? "";
       received.set(text, (received.get(text) ?? 0) + 1);
     }
     const share = Math.ceil(20 / allowedCount);

@@ -1,3 +1,6 @@
+import type { FeatureSlot } from "./descriptions.js";
+import type { ItemKind } from "./equipment.js";
+
 export interface OccupationRow {
   from: number;
   to: number;
@@ -5,6 +8,9 @@ export interface OccupationRow {
   weapon: string;
   fightsAs: string;
   tradeGoods: string;
+  weaponKind?: ItemKind;
+  tradeGoodsKind?: ItemKind;
+  tradeGoodsSlot?: FeatureSlot;
 }
 
 export const occupationTable: readonly OccupationRow[] = [
@@ -39,6 +45,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Axe",
     fightsAs: "Handaxe",
     tradeGoods: "Cloak of white bear-hide",
+    tradeGoodsSlot: "garment",
   },
   {
     from: 9,
@@ -47,6 +54,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Scimitar (longsword)",
     fightsAs: "Longsword",
     tradeGoods: "Cloak of braided horsehair",
+    tradeGoodsSlot: "garment",
   },
   {
     from: 11,
@@ -55,6 +63,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Spear",
     fightsAs: "Spear",
     tradeGoods: "Cloak of black leopard-hide",
+    tradeGoodsSlot: "garment",
   },
   {
     from: 13,
@@ -71,6 +80,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Hammer (club)",
     fightsAs: "Club",
     tradeGoods: "Bronze tongs, scorched black",
+    weaponKind: "hammer",
   },
   {
     from: 15,
@@ -111,6 +121,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Spear",
     fightsAs: "Spear",
     tradeGoods: "Waterskin of tanned gazelle-hide",
+    tradeGoodsKind: "waterskin",
   },
   {
     from: 21,
@@ -119,6 +130,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Club",
     fightsAs: "Club",
     tradeGoods: "Broken manacles",
+    tradeGoodsKind: "manacles",
   },
   {
     from: 22,
@@ -127,6 +139,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Net (club)",
     fightsAs: "Club",
     tradeGoods: "Jar of salted eels",
+    weaponKind: "net",
   },
   {
     from: 24,
@@ -183,6 +196,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Short sword",
     fightsAs: "Short sword",
     tradeGoods: "Hooded cloak patched from stolen silks",
+    tradeGoodsSlot: "garment",
   },
   {
     from: 34,
@@ -231,6 +245,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Spear",
     fightsAs: "Spear",
     tradeGoods: "Coil of rope knotted with sailors' charms",
+    tradeGoodsKind: "rope",
   },
   {
     from: 44,
@@ -271,6 +286,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Hammer",
     fightsAs: "Warhammer",
     tradeGoods: "Copper chisel",
+    weaponKind: "hammer",
   },
   {
     from: 52,
@@ -303,6 +319,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Pick (handaxe)",
     fightsAs: "Handaxe",
     tradeGoods: "50' rope knotted every arm's length",
+    tradeGoodsKind: "rope",
   },
   {
     from: 56,
@@ -399,6 +416,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Pick (club)",
     fightsAs: "Club",
     tradeGoods: "Clay oil lamp shaped like a squatting toad, light spilling from its bulging eyes",
+    tradeGoodsKind: "oil-lamp",
   },
   {
     from: 68,
@@ -423,6 +441,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Spear",
     fightsAs: "Spear",
     tradeGoods: "Waterskin hung with blue tassels",
+    tradeGoodsKind: "waterskin",
   },
   {
     from: 71,
@@ -447,6 +466,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Longsword",
     fightsAs: "Longsword",
     tradeGoods: "Hide armour of patched crocodile-skin",
+    tradeGoodsSlot: "garment",
   },
   {
     from: 74,
@@ -455,6 +475,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Club",
     fightsAs: "Club",
     tradeGoods: "Torn mourning clothes smeared with ash",
+    tradeGoodsSlot: "garment",
   },
   {
     from: 75,
@@ -487,6 +508,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Hammer",
     fightsAs: "Warhammer",
     tradeGoods: "3 bronze spikes",
+    weaponKind: "hammer",
   },
   {
     from: 79,
@@ -551,6 +573,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Club",
     fightsAs: "Club",
     tradeGoods: "Rope harness that once dragged a giant idol",
+    tradeGoodsKind: "rope",
   },
   {
     from: 87,
@@ -575,6 +598,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Club (torch)",
     fightsAs: "Club",
     tradeGoods: "Flask of oil",
+    weaponKind: "torch",
   },
   {
     from: 90,
@@ -599,6 +623,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Spear",
     fightsAs: "Spear",
     tradeGoods: "Travel cloak dusty from a hundred roads",
+    tradeGoodsSlot: "garment",
   },
   {
     from: 93,
@@ -615,6 +640,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Hammer (club)",
     fightsAs: "Club",
     tradeGoods: "Bag of charcoal from a sacred grove",
+    weaponKind: "hammer",
   },
   {
     from: 97,

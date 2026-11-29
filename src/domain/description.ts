@@ -1,9 +1,11 @@
 import type { AbilityName, AbilityScore } from "./ability.js";
 import type { Sex } from "./name.js";
+import { pickAllowed } from "./pick-allowed.js";
 import type { Dice } from "./ports/dice.js";
 import {
   type DescriptionFeature,
   descriptionTables,
+  type FeatureSlot,
   type ImpliedAbility,
 } from "./tables/descriptions.js";
 
@@ -23,7 +25,7 @@ const impliedAbilityNames: Record<ImpliedAbility, AbilityName> = {
   INT: "intelligence",
 };
 
-function isAllowed(
+function impliedAllowed(
   feature: DescriptionFeature,
   abilities: Record<AbilityName, AbilityScore>,
 ): boolean {
@@ -33,38 +35,36 @@ function isAllowed(
   return feature.implies.endsWith("+") ? modifier >= 1 : modifier <= -1;
 }
 
-export function pickAllowed(
-  features: readonly DescriptionFeature[],
-  rolled: number,
-  abilities: Record<AbilityName, AbilityScore>,
-): DescriptionFeature | undefined {
-  const rolledFeature = features[rolled - 1];
-  if (rolledFeature === undefined) return undefined;
-  if (isAllowed(rolledFeature, abilities)) return rolledFeature;
-  const allowed = features.filter((feature) => isAllowed(feature, abilities));
-  if (allowed.length === 0) return undefined;
-  const disallowedBefore = features
-    .slice(0, rolled - 1)
-    .filter((feature) => !isAllowed(feature, abilities)).length;
-  return allowed[disallowedBefore % allowed.length];
-}
-
 export function rollFeatures(
   dice: Dice,
   sex: Sex,
   abilities: Record<AbilityName, AbilityScore>,
+  blockedSlots: readonly FeatureSlot[] = [],
 ): Feature[] {
   const categories = descriptionTables[sex];
-  const chosen: number[] = [];
+  const rolledCategories: number[] = [];
+  const usedCategories: number[] = [];
   const features: Feature[] = [];
+  const takenSlots: FeatureSlot[] = [...blockedSlots];
+  const isAllowed = (candidate: DescriptionFeature) =>
+    impliedAllowed(candidate, abilities) &&
+    (candidate.slot === undefined || !takenSlots.includes(candidate.slot));
   for (let i = 0; i < featureCount; i++) {
     let category = dice.roll(categoryDieSides);
-    while (chosen.includes(category)) category = dice.roll(categoryDieSides);
-    chosen.push(category);
-    const entry = categories[category - 1];
+    while (rolledCategories.includes(category)) category = dice.roll(categoryDieSides);
+    rolledCategories.push(category);
+    let index = category - 1;
+    for (let step = 0; step < categories.length; step++) {
+      const candidate = categories[index];
+      if (!usedCategories.includes(index) && candidate?.features.some(isAllowed)) break;
+      index = (index + 1) % categories.length;
+    }
+    usedCategories.push(index);
+    const entry = categories[index];
     const rolled = dice.roll(featureDieSides);
-    const feature = entry && pickAllowed(entry.features, rolled, abilities);
+    const feature = entry && pickAllowed(entry.features, rolled, isAllowed);
     if (entry === undefined || feature === undefined) throw new Error("description table is short");
+    if (feature.slot !== undefined) takenSlots.push(feature.slot);
     features.push({ category: entry.name, feature: feature.text });
   }
   return features;

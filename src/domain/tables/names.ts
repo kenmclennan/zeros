@@ -1,3 +1,30 @@
+import type { FeatureSlot } from "./descriptions.js";
+
+export interface NicknameRule {
+  needs?: "strength" | "agility" | "intelligence";
+  slot?: FeatureSlot;
+}
+
+export const nicknameRules: Readonly<Record<string, NicknameRule>> = {
+  "the Mighty": { needs: "strength" },
+  "the Strong": { needs: "strength" },
+  "the Ox": { needs: "strength" },
+  "the Quick": { needs: "agility" },
+  "the Swift": { needs: "agility" },
+  "the Brilliant": { needs: "intelligence" },
+  "the Bald": { slot: "hair" },
+  "Brown-hair": { slot: "hair" },
+  "Red-hair": { slot: "hair" },
+  "the Grey": { slot: "hair" },
+  "Green-eyes": { slot: "eyes" },
+  "One-eye": { slot: "eyes" },
+  "the Silent": { slot: "voice" },
+  "the Whisperer": { slot: "voice" },
+  "the Tall": { slot: "build" },
+  "the Short": { slot: "build" },
+  "the Thin": { slot: "build" },
+};
+
 export const maleNames: readonly string[] = [
   "Araltuk",
   "Artai",

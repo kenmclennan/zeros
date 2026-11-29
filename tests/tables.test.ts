@@ -80,6 +80,7 @@ describe("description tables", () => {
         expect(data[i]?.name).toBe(category.name);
         expect(data[i]?.features.map((f) => f.text)).toEqual(category.features);
         expect(data[i]?.features.map((f) => f.implies ?? "")).toEqual(category.implies);
+        expect(data[i]?.features.map((f) => f.slot ?? "")).toEqual(category.slots);
       });
     }
   });

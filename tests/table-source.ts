@@ -44,6 +44,7 @@ export interface CategorySource {
   name: string;
   features: string[];
   implies: string[];
+  slots: string[];
   rolls: number[];
 }
 
@@ -58,6 +59,7 @@ export function parseCategories(markdown: string): CategorySource[] {
         name: title.replace(/^\w+ \d+\. /, ""),
         features: rows.map((row) => row.cells[0] ?? ""),
         implies: rows.map((row) => row.cells[1] ?? ""),
+        slots: rows.map((row) => row.cells[2] ?? ""),
         rolls: rows.flatMap((row) => row.rolls),
       };
     });

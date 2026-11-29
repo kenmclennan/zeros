@@ -1,5 +1,8 @@
+import type { AbilityName, AbilityScore } from "./ability.js";
+import { pickAllowed } from "./pick-allowed.js";
 import type { Dice } from "./ports/dice.js";
-import { femaleNames, maleNames, nicknames } from "./tables/names.js";
+import type { FeatureSlot } from "./tables/descriptions.js";
+import { femaleNames, maleNames, nicknameRules, nicknames } from "./tables/names.js";
 
 export type Sex = "male" | "female";
 
@@ -24,10 +27,28 @@ export function rollSex(dice: Dice): Sex {
   return dice.roll(sexSides) === 1 ? "male" : "female";
 }
 
-export function rollName(dice: Dice, sex: Sex): ZeroName {
+export function nicknameSlot(nickname: string | null): FeatureSlot | undefined {
+  return nickname === null ? undefined : nicknameRules[nickname]?.slot;
+}
+
+function nicknameAllowed(nickname: string, abilities: Record<AbilityName, AbilityScore>): boolean {
+  const needs = nicknameRules[nickname]?.needs;
+  return needs === undefined || abilities[needs].modifier >= 1;
+}
+
+export function rollName(
+  dice: Dice,
+  sex: Sex,
+  abilities: Record<AbilityName, AbilityScore>,
+): ZeroName {
   const given = entry(sex === "male" ? maleNames : femaleNames, dice.roll(nameSides));
   const takesNickname = dice.roll(nicknameChanceSides) <= nicknameChance;
   if (!takesNickname) return { given, nickname: null, display: given };
-  const nickname = entry(nicknames, dice.roll(nameSides));
+  const rolled = dice.roll(nameSides);
+  entry(nicknames, rolled);
+  const nickname = pickAllowed(nicknames, rolled, (candidate) =>
+    nicknameAllowed(candidate, abilities),
+  );
+  if (nickname === undefined) throw new Error("nickname table has no allowed entry");
   return { given, nickname, display: `${given} ${nickname}` };
 }

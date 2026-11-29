@@ -1,5 +1,6 @@
+import { pickAllowed } from "./pick-allowed.js";
 import type { Dice } from "./ports/dice.js";
-import { equipmentTable } from "./tables/equipment.js";
+import { equipmentKind, equipmentTable, type ItemKind } from "./tables/equipment.js";
 
 export type Alignment = "lawful" | "neutral" | "chaotic";
 
@@ -14,8 +15,15 @@ export function lookupEquipment(roll: number): string {
   return item;
 }
 
-export function rollEquipmentRow(dice: Dice): number {
-  return dice.roll(equipmentSides);
+export function rollEquipment(dice: Dice, claimedKinds: readonly ItemKind[]): string {
+  const rolled = dice.roll(equipmentSides);
+  lookupEquipment(rolled);
+  const item = pickAllowed(equipmentTable, rolled, (candidate) => {
+    const kind = equipmentKind(candidate);
+    return kind === undefined || !claimedKinds.includes(kind);
+  });
+  if (item === undefined) throw new Error("equipment table has no allowed entry");
+  return item;
 }
 
 export function rollCopper(dice: Dice): number {

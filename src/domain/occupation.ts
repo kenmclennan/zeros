@@ -1,4 +1,6 @@
 import type { Dice } from "./ports/dice.js";
+import type { FeatureSlot } from "./tables/descriptions.js";
+import type { ItemKind } from "./tables/equipment.js";
 import { occupationTable } from "./tables/occupations.js";
 import { weaponTable } from "./tables/weapons.js";
 
@@ -16,6 +18,19 @@ export function weaponDamage(fightsAs: string): string {
   const row = weaponTable.find((weapon) => weapon.name === fightsAs);
   if (!row) throw new Error(`no Table 3-1 weapon named ${fightsAs}`);
   return row.damage;
+}
+
+export interface OccupationClaims {
+  itemKinds: ItemKind[];
+  slots: FeatureSlot[];
+}
+
+export function occupationClaims(occupation: Occupation): OccupationClaims {
+  const row = occupationTable.find((entry) => entry.name === occupation.name);
+  const itemKinds: ItemKind[] = [];
+  if (row?.weaponKind !== undefined) itemKinds.push(row.weaponKind);
+  if (row?.tradeGoodsKind !== undefined) itemKinds.push(row.tradeGoodsKind);
+  return { itemKinds, slots: row?.tradeGoodsSlot === undefined ? [] : [row.tradeGoodsSlot] };
 }
 
 function toOccupation(row: (typeof occupationTable)[number]): Occupation {

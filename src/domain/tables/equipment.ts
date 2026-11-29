@@ -1,3 +1,19 @@
+export type ItemKind = "net" | "torch" | "hammer" | "rope" | "waterskin" | "oil-lamp" | "manacles";
+
+const equipmentKindRules: readonly (readonly [RegExp, ItemKind])[] = [
+  [/^Fishing net/, "net"],
+  [/^Torch/, "torch"],
+  [/^Small hammer/, "hammer"],
+  [/^50' .*rope/, "rope"],
+  [/^Waterskin/, "waterskin"],
+  [/^Clay oil lamp/, "oil-lamp"],
+  [/manacle/i, "manacles"],
+];
+
+export function equipmentKind(item: string): ItemKind | undefined {
+  return equipmentKindRules.find(([pattern]) => pattern.test(item))?.[1];
+}
+
 export const equipmentTable: readonly string[] = [
   "Satchel of cracked red leather",
   "Satchel of shaggy goat-hide",
