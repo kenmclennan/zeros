@@ -64,28 +64,28 @@ Each occupation's weapon belongs to one family:
 
 ## Blades: Blade
 
-| d20 | Entry                                      |
-| --- | ------------------------------------------ |
-| 1   | blade rippled like running water           |
-| 2   | blade etched with crawling script          |
-| 3   | blade notched like a saw near the hilt     |
-| 4   | blade blackened in some forge-ritual       |
-| 5   | blade of green-crusted bronze              |
-| 6   | blade with a wavy, flame-shaped edge       |
-| 7   | blade engraved with hunting lions          |
-| 8   | blade ground thin from years of honing     |
-| 9   | blade with a blood-groove down its length  |
-| 10  | blade with a hole punched near the tip     |
-| 11  | blade that rings like a bell when drawn    |
-| 12  | blade with a red stain that won't wash out |
-| 13  | blade inlaid with a silver wave            |
-| 14  | blade of black, star-flecked meteor-iron   |
-| 15  | blade broken and reground shorter          |
-| 16  | blade engraved with a list of names        |
-| 17  | blade polished bright as a mirror          |
-| 18  | blade with a hooked tip                    |
-| 19  | blade etched with eyes along the spine     |
-| 20  | blade spangled with gold-leaf stars        |
+| d20 | Entry                                     |
+| --- | ----------------------------------------- |
+| 1   | blade rippled like running water          |
+| 2   | blade etched with crawling script         |
+| 3   | blade notched like a saw near the hilt    |
+| 4   | blade blackened in some forge-ritual      |
+| 5   | blade of green-crusted bronze             |
+| 6   | blade with a wavy, flame-shaped edge      |
+| 7   | blade engraved with hunting lions         |
+| 8   | blade ground thin from years of honing    |
+| 9   | blade with a blood-groove down its length |
+| 10  | blade with a hole punched near the tip    |
+| 11  | blade that rings like a bell when drawn   |
+| 12  | blade with a red sheen like old wine      |
+| 13  | blade inlaid with a silver wave           |
+| 14  | blade of black, star-flecked meteor-iron  |
+| 15  | blade broken and reground shorter         |
+| 16  | blade engraved with a list of names       |
+| 17  | blade polished bright as a mirror         |
+| 18  | blade with a hooked tip                   |
+| 19  | blade etched with eyes along the spine    |
+| 20  | blade spangled with gold-leaf stars       |
 
 ## Blades: Scabbard
 
@@ -189,28 +189,28 @@ Each occupation's weapon belongs to one family:
 
 ## Hafted: Mark
 
-| d20 | Entry                                      |
-| --- | ------------------------------------------ |
-| 1   | branded with a bull's head                 |
-| 2   | burned with a sun-sign                     |
-| 3   | carved with an owner's rune                |
-| 4   | marked with a red handprint                |
-| 5   | notched for every skull it has cracked     |
-| 6   | painted with a red octopus                 |
-| 7   | stamped with a smith's lion mark           |
-| 8   | carved with a curse against thieves        |
-| 9   | marked with a toad sigil                   |
-| 10  | cut with three deep slashes                |
-| 11  | painted with a crescent moon               |
-| 12  | carved with a little dancing figure        |
-| 13  | inked with a prayer to a storm-god         |
-| 14  | burned with a jackal's head                |
-| 15  | scratched with a lover's name              |
-| 16  | branded with a slave-master's mark         |
-| 17  | carved with a grinning skull               |
-| 18  | smeared with old blood that won't wash off |
-| 19  | carved with a scorpion                     |
-| 20  | painted with zig-zag lightning             |
+| d20 | Entry                                  |
+| --- | -------------------------------------- |
+| 1   | branded with a bull's head             |
+| 2   | burned with a sun-sign                 |
+| 3   | carved with an owner's rune            |
+| 4   | marked with a red handprint            |
+| 5   | notched for every skull it has cracked |
+| 6   | painted with a red octopus             |
+| 7   | stamped with a smith's lion mark       |
+| 8   | carved with a curse against thieves    |
+| 9   | marked with a toad sigil               |
+| 10  | cut with three deep slashes            |
+| 11  | painted with a crescent moon           |
+| 12  | carved with a little dancing figure    |
+| 13  | inked with a prayer to a storm-god     |
+| 14  | branded with a jackal's head           |
+| 15  | scratched with a lover's name          |
+| 16  | branded with a slave-master's mark     |
+| 17  | carved with a grinning skull           |
+| 18  | notched from a famous brawl            |
+| 19  | carved with a scorpion                 |
+| 20  | painted with zig-zag lightning         |
 
 ## Spears: Head
 
@@ -434,22 +434,22 @@ On the printed sheet the leading word "missiles" becomes the weapon's ammunition
 | 14  | wrapped in a strip of temple banner         |
 | 15  | hung with a tiny bronze toad                |
 | 16  | tied with a horsetail tassel                |
-| 17  | painted with a coiled serpent               |
+| 17  | marked with a coiled serpent                |
 | 18  | scorched black but still serviceable        |
-| 19  | strung with green-stained bone beads        |
+| 19  | wound with green-stained cord               |
 | 20  | marked with a bull's head in red paint      |
 
 ## History
 
 | d20 | Entry                                                 |
 | --- | ----------------------------------------------------- |
-| 1   | pried from a dead temple guard's grip                 |
+| 1   | lifted from a sleeping temple guard                   |
 | 2   | won in a game of knucklebones                         |
-| 3   | dug from a barrow mound                               |
+| 3   | taken from a barrow-king's hoard                      |
 | 4   | given by a dying stranger                             |
 | 5   | stolen from a sleeping drunk                          |
 | 6   | handed down from a grandmother who swore by it        |
-| 7   | found in the belly of a great fish                    |
+| 7   | won from a fisherman in a drinking bet                |
 | 8   | bought for a song from a one-eyed pedlar              |
 | 9   | taken from a bandit who no longer needed it           |
 | 10  | left at the door one stormy night                     |
