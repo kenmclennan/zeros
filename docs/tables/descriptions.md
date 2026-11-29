@@ -42,7 +42,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 17  | hair caught in a copper ring             |         |
 | 18  | snaky dark locks                         |         |
 | 19  | a high-shaven brow                       |         |
-| 20  | iron-gray hair, still thick              |         |
+| 20  | iron-grey hair, still thick              |         |
 
 ### Male 2. Beard and Brows
 
@@ -85,7 +85,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 10  | a great hooked nose                         |         |
 | 11  | clean-cut, aquiline features                |         |
 | 12  | a jagged lightning-bolt scar down one cheek |         |
-| 13  | smoldering, deep-set eyes                   |         |
+| 13  | smouldering, deep-set eyes                  |         |
 | 14  | a heavy, brutish jaw                        |         |
 | 15  | heavy gold hoops in both ears               |         |
 | 16  | a tattooed sun on the cheek                 |         |
@@ -299,7 +299,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 9   | hair piled high and pinned with long bronze needles |         |
 | 10  | tawny hair streaked white like a lynx               |         |
 | 11  | ringlets oiled and scented                          |         |
-| 12  | steel-gray hair cropped to a bristle                |         |
+| 12  | steel-grey hair cropped to a bristle                |         |
 | 13  | dark tresses to the waist                           |         |
 | 14  | hair dyed the green of the sea                      |         |
 | 15  | red hair wild as fire                               |         |
@@ -307,7 +307,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 17  | hair bound by a bronze band                         |         |
 | 18  | a hacked, ragged crop                               |         |
 | 19  | a tall, horned headdress                            |         |
-| 20  | glossy black hair, center-parted                    |         |
+| 20  | glossy black hair, centre-parted                    |         |
 
 ### Female 2. Adornment and Marks
 
@@ -341,11 +341,11 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 1   | a face pale as marble, lips blood-red          |         |
 | 2   | a nose broken and badly set                    |         |
 | 3   | hollow, hungry cheeks                          | STA-    |
-| 4   | clear-cut, aquiline features                   |         |
+| 4   | clean-cut, aquiline features                   |         |
 | 5   | lashes long and black as a raven's wing        |         |
 | 6   | a gap-toothed mouth                            |         |
 | 7   | a face freckled like a speckled egg            |         |
-| 8   | smoldering dark eyes                           |         |
+| 8   | smouldering dark eyes                          |         |
 | 9   | a square jaw with a white scar across the chin |         |
 | 10  | one milky, blind eye                           |         |
 | 11  | bold blue stripes painted across both cheeks   |         |

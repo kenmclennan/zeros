@@ -12,7 +12,7 @@ export const weaponFamilyLabels: Readonly<Record<WeaponFamily, readonly string[]
     "Curved dagger",
     "Knife (dagger)",
     "Short sword",
-    "Executioners Sword (2H)",
+    "Executioner's sword (two-handed sword)",
     "Longsword",
   ],
   hafted: [
@@ -23,7 +23,7 @@ export const weaponFamilyLabels: Readonly<Record<WeaponFamily, readonly string[]
     "Hammer",
     "Pick (handaxe)",
     "Stick (club)",
-    "Pick (as club)",
+    "Pick (club)",
   ],
   spears: ["Spear", "Javelin"],
   missile: ["Sling", "Bow (short)"],
