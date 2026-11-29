@@ -66,7 +66,7 @@ Ken's d100 sword-and-sorcery occupation table. The bracketed weapon is the stand
 | 78 | Mason's Apprentice | Hammer | 3 bronze spikes |
 | 79 | Noble's Bastard | Short sword | Jeweled peacock brooch (worth 10 gp) |
 | 80 | Oil Merchant | Club | Amphora of lamp oil sealed with pitch |
-| 81 | Litter bearer | Staff | Silk veil scented with jasmine |
+| 81 | Litter Bearer | Staff | Silk veil scented with jasmine |
 | 82 | Perfumer | Dagger | Bottle of oil that smells of crushed roses |
 | 83 | Sandal Maker | Awl (dagger) | Pair of sandals with gilded thongs |
 | 84 | Philosopher's Student | Staff | Clay tablet of rude maxims |

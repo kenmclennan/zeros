@@ -507,7 +507,7 @@ export const occupationTable: readonly OccupationRow[] = [
   {
     from: 81,
     to: 81,
-    name: "Litter bearer",
+    name: "Litter Bearer",
     weapon: "Staff",
     fightsAs: "Staff",
     tradeGoods: "Silk veil scented with jasmine",
