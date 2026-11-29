@@ -154,7 +154,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 2   | swaggers, thumbs in belt             |         |      |
 | 3   | shambles along                       | AGI-    |      |
 | 4   | back straight as a spear-shaft       |         |      |
-| 5   | a stooped back                       |         |      |
+| 5   | struts like a fighting cock          |         |      |
 | 6   | prowls with a panther's easy stride  | AGI+    |      |
 | 7   | plods with a heavy, deliberate tread |         |      |
 | 8   | lumbers like a bull                  | STR+    |      |
@@ -223,28 +223,28 @@ The Slot column names the body part or thing a feature describes. A feature is r
 
 ### Male 9. Build
 
-| d20 | Feature                                   | Implies | Slot  |
-| --- | ----------------------------------------- | ------- | ----- |
-| 1   | a gaunt frame, all ribs and sinew         | STA-    | build |
-| 2   | a lean, muscle-knotted frame              | STR+    | build |
-| 3   | a barrel chest                            | STA+    | build |
-| 4   | a paunch like a wine-jar                  |         | build |
-| 5   | broad, sun-browned shoulders              | STR+    | build |
-| 6   | a head taller than anyone in the crowd    |         | build |
-| 7   | a lean, hungry, jackal-thin frame         | STA-    | build |
-| 8   | a broad, muscled back                     | STR+    | build |
-| 9   | a squat, stocky trunk                     | STA+    | build |
-| 10  | a tall, gangling frame                    |         | build |
-| 11  | a thick bull neck                         | STR+    | build |
-| 12  | thick black hair at the throat and wrists |         |       |
-| 13  | a smooth, boyish frame                    |         | build |
-| 14  | a great hunched back                      |         | build |
-| 15  | a body bent around an old spear wound     |         | build |
-| 16  | a lithe, supple body                      | AGI+    | build |
-| 17  | a body gone soft and slack                | STR-    | build |
-| 18  | skin oiled to a bronze gleam              |         |       |
-| 19  | a narrow, bird-like chest                 | STR-    | build |
-| 20  | a giant's thick frame                     | STR+    | build |
+| d20 | Feature                                       | Implies | Slot  |
+| --- | --------------------------------------------- | ------- | ----- |
+| 1   | a gaunt frame, all ribs and sinew             | STA-    | build |
+| 2   | a lean, muscle-knotted frame                  | STR+    | build |
+| 3   | a barrel chest                                | STA+    | build |
+| 4   | a paunch like a wine-jar                      |         | build |
+| 5   | broad, sun-browned shoulders                  | STR+    | build |
+| 6   | a head taller than anyone in the crowd        |         | build |
+| 7   | a lean, hungry, jackal-thin frame             | STA-    | build |
+| 8   | a broad, muscled back                         | STR+    | build |
+| 9   | a squat, stocky trunk                         | STA+    | build |
+| 10  | a tall, gangling frame                        |         | build |
+| 11  | a thick bull neck                             | STR+    | build |
+| 12  | thick black hair at the throat and wrists     |         |       |
+| 13  | a smooth, boyish frame                        |         | build |
+| 14  | a great hunched back                          |         | build |
+| 15  | a spear-scar like a starburst across the ribs |         |       |
+| 16  | a lithe, supple body                          | AGI+    | build |
+| 17  | a body gone soft and slack                    | STR-    | build |
+| 18  | skin oiled to a bronze gleam                  |         |       |
+| 19  | a narrow, bird-like chest                     | STR-    | build |
+| 20  | a giant's thick frame                         | STR+    | build |
 
 ### Male 10. Habit
 
@@ -405,7 +405,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | d20 | Feature                         | Implies | Slot |
 | --- | ------------------------------- | ------- | ---- |
 | 1   | a swinging, long-legged stride  | AGI+    |      |
-| 2   | a stooped back                  |         |      |
+| 2   | stalks about, chin held high    |         |      |
 | 3   | a furtive, slinking manner      |         |      |
 | 4   | a light, springing step         | AGI+    |      |
 | 5   | sways like a cobra              | AGI+    |      |
@@ -419,7 +419,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 13  | lopes like a wolf               |         |      |
 | 14  | stands as still as a heron      |         |      |
 | 15  | pads soundlessly like a cat     | AGI+    |      |
-| 16  | shuffles like a bent crone      | AGI-    |      |
+| 16  | stumbles over every threshold   | AGI-    |      |
 | 17  | bustles along, elbows out       |         |      |
 | 18  | lounges with lazy ease          |         |      |
 | 19  | marches as if to a war-drum     |         |      |
@@ -490,7 +490,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 9   | a lithe, supple frame                         | AGI+    | build |
 | 10  | a small, sparrow-boned frame                  | STR-    | build |
 | 11  | a full, voluptuous figure                     |         | build |
-| 12  | a great hunched back                          |         | build |
+| 12  | a plump, round, dimpled frame                 |         | build |
 | 13  | a tall, willowy figure                        |         | build |
 | 14  | a barrel-chested frame                        | STA+    | build |
 | 15  | a sun-browned, hard body                      | STA+    | build |

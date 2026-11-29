@@ -145,7 +145,7 @@ describe("seeded dice", () => {
           },
           {
             "category": "Bearing",
-            "feature": "a stooped back",
+            "feature": "stalks about, chin held high",
           },
         ],
         "hitPoints": 1,
