@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { createSeededDice } from "../src/adapters/seeded-dice.js";
-import { rollFeatures } from "../src/domain/description.js";
+import { pickAllowed, rollFeatures } from "../src/domain/description.js";
 import {
   type AbilityName,
   type AbilityScore,
@@ -9,6 +9,12 @@ import {
   rollZero,
 } from "../src/domain/index.js";
 import { scriptedDice } from "./helpers.js";
+
+function table(implies: (string | undefined)[]): { text: string; implies?: "STR+" | "STR-" }[] {
+  return implies.map((tag, i) =>
+    tag === undefined ? { text: `e${i}` } : { text: `e${i}`, implies: tag as "STR+" },
+  );
+}
 
 function abilitiesWith(
   overrides: Partial<Record<AbilityName, number>> = {},
@@ -79,8 +85,8 @@ describe("description", () => {
     const roll = (abilities: Record<AbilityName, AbilityScore>) =>
       rollFeatures(scriptedDice([9, 3, 1, 1]), "male", abilities)[0]?.feature;
     expect(roll(strong)).toBe(build[2]?.text);
-    expect(roll(neutral)).toBe(build[3]?.text);
-    expect(roll(weak)).toBe(build[3]?.text);
+    expect(roll(neutral)).not.toBe(build[2]?.text);
+    expect(roll(weak)).not.toBe(build[2]?.text);
   });
 
   it("keeps a plus feature at plus one and skips it at zero", () => {
@@ -89,14 +95,44 @@ describe("description", () => {
     const roll = (abilities: Record<AbilityName, AbilityScore>) =>
       rollFeatures(scriptedDice([9, 16, 1, 1]), "male", abilities)[0]?.feature;
     expect(roll(abilitiesWith({ agility: 1 }))).toBe("a lithe, supple body");
-    expect(roll(neutral)).toBe(build[17]?.text);
+    expect(roll(neutral)).not.toBe("a lithe, supple body");
   });
 
-  it("wraps from entry 20 to the first allowed entry", () => {
-    const build = descriptionTables.male[8]?.features ?? [];
-    expect(build[19]).toMatchObject({ text: "a giant's thick frame", implies: "STR+" });
-    const wrapped = rollFeatures(scriptedDice([9, 20, 1, 1]), "male", neutral);
-    expect(wrapped[0]?.feature).toBe(build[3]?.text);
+  it("returns the rolled entry when it is allowed", () => {
+    const features = table([undefined, "STR+", undefined, undefined]);
+    expect(pickAllowed(features, 3, neutral)?.text).toBe("e2");
+  });
+
+  it("maps the first and second disallowed entries to the first and second allowed entries", () => {
+    const features = table(["STR+", undefined, "STR+", undefined, undefined]);
+    expect(pickAllowed(features, 1, neutral)?.text).toBe("e1");
+    expect(pickAllowed(features, 3, neutral)?.text).toBe("e3");
+  });
+
+  it("wraps the mapping when there are more disallowed than allowed entries", () => {
+    const features = table(["STR+", "STR+", "STR+", undefined, undefined]);
+    expect(pickAllowed(features, 1, neutral)?.text).toBe("e3");
+    expect(pickAllowed(features, 2, neutral)?.text).toBe("e4");
+    expect(pickAllowed(features, 3, neutral)?.text).toBe("e3");
+  });
+
+  it("returns nothing when no entry is allowed", () => {
+    expect(pickAllowed(table(["STR+", "STR+"]), 1, neutral)).toBeUndefined();
+  });
+
+  it("gives no allowed entry more than its share of the 20 rolls", () => {
+    const tags = Array.from({ length: 20 }, (_, i) =>
+      i % 4 === 1 || i === 2 ? "STR+" : undefined,
+    );
+    const features = table(tags);
+    const allowedCount = tags.filter((t) => t === undefined).length;
+    const received = new Map<string, number>();
+    for (let rolled = 1; rolled <= 20; rolled++) {
+      const text = pickAllowed(features, rolled, neutral)?.text ?? "";
+      received.set(text, (received.get(text) ?? 0) + 1);
+    }
+    const share = Math.ceil(20 / allowedCount);
+    for (const count of received.values()) expect(count).toBeLessThanOrEqual(share);
   });
 
   it("leaves an untagged roll the same whatever the abilities", () => {

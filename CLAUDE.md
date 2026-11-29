@@ -34,5 +34,5 @@ A 0-level funnel character generator for old-school fantasy RPGs. Hexagonal Type
 6. `roll(6)` alignment, skipped when the caller fixes it.
 7. `roll(2)` sex, `roll(100)` name, `roll(100)` nickname chance (1-40 takes one) and only then `roll(100)` nickname.
 8. One die call per dice term in the trade goods.
-9. Features, twice: `roll(10)` category (rerolled while it repeats the first) then `roll(20)` feature. A feature whose implied ability disagrees with that ability's modifier is replaced by the next allowed entry in the same table, with no extra roll.
+9. Features, twice: `roll(10)` category (rerolled while it repeats the first) then `roll(20)` feature. A feature whose implied ability disagrees with that ability's modifier is replaced, with no extra roll, by an allowed entry of the same table: the k-th disallowed entry in table order (from 0) maps to allowed entry k modulo the allowed count.
 10. Weapon flair, after the features: `roll(6)`; on 1 `roll(20)` nickname. On 2-6 one detail: for blades, hafted, spears and missile `roll(5)` picks a part table (1-4) or history (5), for oddments `roll(2)` picks oddments (1) or history (2); then `roll(20)` in the chosen table.

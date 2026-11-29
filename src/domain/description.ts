@@ -33,16 +33,20 @@ function isAllowed(
   return feature.implies.endsWith("+") ? modifier >= 1 : modifier <= -1;
 }
 
-function pickAllowed(
+export function pickAllowed(
   features: readonly DescriptionFeature[],
   rolled: number,
   abilities: Record<AbilityName, AbilityScore>,
 ): DescriptionFeature | undefined {
-  for (let step = 0; step < features.length; step++) {
-    const feature = features[(rolled - 1 + step) % features.length];
-    if (feature !== undefined && isAllowed(feature, abilities)) return feature;
-  }
-  return undefined;
+  const rolledFeature = features[rolled - 1];
+  if (rolledFeature === undefined) return undefined;
+  if (isAllowed(rolledFeature, abilities)) return rolledFeature;
+  const allowed = features.filter((feature) => isAllowed(feature, abilities));
+  if (allowed.length === 0) return undefined;
+  const disallowedBefore = features
+    .slice(0, rolled - 1)
+    .filter((feature) => !isAllowed(feature, abilities)).length;
+  return allowed[disallowedBefore % allowed.length];
 }
 
 export function rollFeatures(
