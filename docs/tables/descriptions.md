@@ -104,7 +104,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 2   | a wolfish grin                   |         | mouth |
 | 3   | a thin-lipped smile              |         | mouth |
 | 4   | furtive, darting eyes            |         | eyes  |
-| 5   | a cringing, hangdog look         |         |       |
+| 5   | a sheepish, hangdog look         |         |       |
 | 6   | a slack, wine-sodden gape        |         | mouth |
 | 7   | a face as still as a carved idol |         |       |
 | 8   | a hungry, calculating look       | INT+    |       |
@@ -160,7 +160,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 8   | lumbers like a bull                  | STR+    |      |
 | 9   | paces like a caged lion              |         |      |
 | 10  | stands watchfully still              |         |      |
-| 11  | cringes like a beaten dog            |         |      |
+| 11  | skulks like a hyena                  |         |      |
 | 12  | rolls along on bow legs              |         |      |
 | 13  | a light, quick step                  | AGI+    |      |
 | 14  | drags one foot like a tomb-walker    | AGI-    |      |
@@ -241,7 +241,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 14  | a great hunched back                          |         | build |
 | 15  | a spear-scar like a starburst across the ribs |         |       |
 | 16  | a lithe, supple body                          | AGI+    | build |
-| 17  | a body gone soft and slack                    | STR-    | build |
+| 17  | a pot belly on spindly legs                   | STR-    | build |
 | 18  | skin oiled to a bronze gleam                  |         |       |
 | 19  | a narrow, bird-like chest                     | STR-    | build |
 | 20  | a giant's thick frame                         | STR+    | build |
@@ -343,7 +343,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 12  | a crescent moon tattooed beneath one eye       |         |           |
 | 13  | a pointed, fox-like chin                       |         |           |
 | 14  | kohl-rimmed emerald eyes                       |         | eyes      |
-| 15  | a pale, fever-pinched face                     | STA-    |           |
+| 15  | a wan, moon-pale face                          | STA-    |           |
 | 16  | a jutting, defiant chin                        |         |           |
 | 17  | high, sharp cheekbones                         |         |           |
 | 18  | a proud, hawk-beaked nose                      |         |           |
@@ -411,7 +411,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 5   | sways like a cobra              | AGI+    |      |
 | 6   | tiptoes as if on hot coals      |         |      |
 | 7   | quick, bird-like movements      |         |      |
-| 8   | plods wearily                   | STA-    |      |
+| 8   | puffs and pants at every step   | STA-    |      |
 | 9   | stands feet planted like an oak |         |      |
 | 10  | paces restlessly                |         |      |
 | 11  | flinches like a startled deer   |         |      |
@@ -494,10 +494,10 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 13  | a tall, willowy figure                        |         | build |
 | 14  | a barrel-chested frame                        | STA+    | build |
 | 15  | a sun-browned, hard body                      | STA+    | build |
-| 16  | favours one side, from an old knife wound     |         |       |
-| 17  | a soft, pale body                             | STR-    | build |
+| 16  | a knife-scar zigzagging across the belly      |         |       |
+| 17  | a soft, pillowy figure                        | STR-    | build |
 | 18  | a tiny frame, barely chest-high to the others |         | build |
-| 19  | a frail frame, pale as a moth                 | STA-    | build |
+| 19  | a willow-thin frame that sways in a breeze    | STA-    | build |
 | 20  | a powerful, muscled frame                     | STR+    | build |
 
 ### Female 10. Habit
