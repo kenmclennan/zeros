@@ -1,4 +1,4 @@
-import { rollZero, type Zero } from "../../domain/index.js";
+import { rollZeros } from "../../domain/index.js";
 import { createSeededDice } from "../seeded-dice.js";
 import { parseCli, usage } from "./args.js";
 import { renderAscii, renderJson, renderText } from "./render.js";
@@ -29,8 +29,7 @@ export function run(argv: string[], io: Io): number {
     survivors: args.survivors,
     demihumanChance: args.demihumanChance,
   };
-  const zeros: Zero[] = [];
-  for (let i = 0; i < args.count; i++) zeros.push(rollZero(dice, options));
+  const zeros = rollZeros(dice, args.count, options);
 
   if (args.format === "ascii") {
     io.stdout(
