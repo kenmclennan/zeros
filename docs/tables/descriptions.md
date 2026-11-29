@@ -82,8 +82,8 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 5   | one eye, the other a seam                   |         | eyes      |
 | 6   | a face daubed with white war-paint          |         |           |
 | 7   | a wide grin flashing several gold teeth     |         | mouth     |
-| 8   | blackened, broken teeth                     |         | mouth     |
-| 9   | a pox-pitted face                           |         |           |
+| 8   | teeth stained black with betel              |         | mouth     |
+| 9   | a face pocked like hammered bronze          |         |           |
 | 10  | a great hooked nose                         |         |           |
 | 11  | clean-cut, aquiline features                |         |           |
 | 12  | a jagged lightning-bolt scar down one cheek |         | face-scar |
@@ -173,28 +173,28 @@ The Slot column names the body part or thing a feature describes. A feature is r
 
 ### Male 7. Voice
 
-| d20 | Feature                          | Implies | Slot  |
-| --- | -------------------------------- | ------- | ----- |
-| 1   | bellows like a bull              |         | voice |
-| 2   | a low, rumbling voice            |         | voice |
-| 3   | growls deep in the throat        |         | voice |
-| 4   | a shrill, cracking voice         |         | voice |
-| 5   | barks like a dog                 |         | voice |
-| 6   | a voice like grinding millstones |         | voice |
-| 7   | wheedles and whines              |         | voice |
-| 8   | croaks like a raven              |         | voice |
-| 9   | a rich, musical voice            |         | voice |
-| 10  | a thick hill-folk accent         |         | voice |
-| 11  | stammers when afraid             |         | voice |
-| 12  | a hoarse, smoke-cured voice      |         | voice |
-| 13  | grunts in place of words         |         | voice |
-| 14  | purrs silkily                    |         | voice |
-| 15  | a voice like a war-horn          |         | voice |
-| 16  | lisps through missing teeth      |         | voice |
-| 17  | hisses every s like a serpent    |         | voice |
-| 18  | swears by every god              |         | voice |
-| 19  | speaks in a pious singsong       |         | voice |
-| 20  | a hollow, mournful voice         |         | voice |
+| d20 | Feature                                   | Implies | Slot  |
+| --- | ----------------------------------------- | ------- | ----- |
+| 1   | bellows like a bull                       |         | voice |
+| 2   | a low, rumbling voice                     |         | voice |
+| 3   | growls deep in the throat                 |         | voice |
+| 4   | a shrill, cracking voice                  |         | voice |
+| 5   | barks like a dog                          |         | voice |
+| 6   | a voice like grinding millstones          |         | voice |
+| 7   | wheedles and whines                       |         | voice |
+| 8   | croaks like a raven                       |         | voice |
+| 9   | a rich, musical voice                     |         | voice |
+| 10  | a thick hill-folk accent                  |         | voice |
+| 11  | stammers when afraid                      |         | voice |
+| 12  | a hoarse, smoke-cured voice               |         | voice |
+| 13  | grunts in place of words                  |         | voice |
+| 14  | purrs silkily                             |         | voice |
+| 15  | a voice like a war-horn                   |         | voice |
+| 16  | whistles through a gap in the front teeth |         | voice |
+| 17  | hisses every s like a serpent             |         | voice |
+| 18  | swears by every god                       |         | voice |
+| 19  | speaks in a pious singsong                |         | voice |
+| 20  | a hollow, mournful voice                  |         | voice |
 
 ### Male 8. Arms and Hands
 
@@ -215,8 +215,8 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 13  | fingers loaded with glittering glass rings |         |      |
 | 14  | an octopus tattooed coiling round one arm  |         |      |
 | 15  | arms painted with stripes of red ochre     |         |      |
-| 16  | tremulous, palsied hands                   | AGI-    |      |
-| 17  | a withered left arm                        | STR-    |      |
+| 16  | big, fumbling, clumsy hands                | AGI-    |      |
+| 17  | spindly arms like a mantis's               | STR-    |      |
 | 18  | a copper ring on each thumb                |         |      |
 | 19  | burn-scarred forearms                      |         |      |
 | 20  | hairy, thick-wristed arms                  | STR+    |      |
@@ -225,20 +225,20 @@ The Slot column names the body part or thing a feature describes. A feature is r
 
 | d20 | Feature                                   | Implies | Slot  |
 | --- | ----------------------------------------- | ------- | ----- |
-| 1   | a gaunt, half-starved frame               | STA-    | build |
+| 1   | a gaunt frame, all ribs and sinew         | STA-    | build |
 | 2   | a lean, muscle-knotted frame              | STR+    | build |
 | 3   | a barrel chest                            | STA+    | build |
 | 4   | a paunch like a wine-jar                  |         | build |
 | 5   | broad, sun-browned shoulders              | STR+    | build |
 | 6   | a head taller than anyone in the crowd    |         | build |
-| 7   | a frame like a starved dog's              | STA-    | build |
+| 7   | a lean, hungry, jackal-thin frame         | STA-    | build |
 | 8   | a broad, muscled back                     | STR+    | build |
 | 9   | a squat, stocky trunk                     | STA+    | build |
 | 10  | a tall, gangling frame                    |         | build |
 | 11  | a thick bull neck                         | STR+    | build |
 | 12  | thick black hair at the throat and wrists |         |       |
 | 13  | a smooth, boyish frame                    |         | build |
-| 14  | a hunched, crooked spine                  |         | build |
+| 14  | a great hunched back                      |         | build |
 | 15  | a body bent around an old spear wound     |         | build |
 | 16  | a lithe, supple body                      | AGI+    | build |
 | 17  | a body gone soft and slack                | STR-    | build |
@@ -263,7 +263,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 11  | makes the horned sign against evil at every oath |         |       |
 | 12  | talks to a pet rat                               |         |       |
 | 13  | reeks of sour wine                               |         |       |
-| 14  | laughs at others' pain                           |         |       |
+| 14  | laughs at all the wrong moments                  |         |       |
 | 15  | sleeps sitting up                                |         |       |
 | 16  | bites coins to test them                         |         |       |
 | 17  | scratches at old scars                           |         |       |
@@ -348,7 +348,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 17  | high, sharp cheekbones                         |         |           |
 | 18  | a proud, hawk-beaked nose                      |         |           |
 | 19  | yellow eyes like a cat's                       |         | eyes      |
-| 20  | brown teeth, half gone                         |         | mouth     |
+| 20  | teeth filed to points                          |         | mouth     |
 
 ### Female 4. Expression
 
@@ -452,34 +452,34 @@ The Slot column names the body part or thing a feature describes. A feature is r
 
 ### Female 8. Arms and Hands
 
-| d20 | Feature                                     | Implies | Slot |
-| --- | ------------------------------------------- | ------- | ---- |
-| 1   | arms coiled with bronze serpent bangles     |         |      |
-| 2   | fingers hooked like talons                  |         |      |
-| 3   | arms tattooed with leaping tigers           |         |      |
-| 4   | rope-scarred wrists                         |         |      |
-| 5   | a missing fingertip                         |         |      |
-| 6   | strong, sun-burnt arms                      | STR+    |      |
-| 7   | palms painted with staring red eyes         |         |      |
-| 8   | fingertips dipped in gold paint             |         |      |
-| 9   | a blue lotus tattooed on the wrist          |         |      |
-| 10  | a burned, puckered forearm                  |         |      |
-| 11  | a lion's-claw scar raked across one forearm |         |      |
-| 12  | thin, bird-boned wrists                     | STR-    |      |
-| 13  | a brass armlet above the elbow              |         |      |
-| 14  | long black nails filed to claw-points       |         |      |
-| 15  | nails bitten to the quick                   |         |      |
-| 16  | a withered, crooked arm                     | STR-    |      |
-| 17  | deft, quick fingers                         | AGI+    |      |
-| 18  | a whip-scar across the knuckles             |         |      |
-| 19  | heavy, muscular forearms                    | STR+    |      |
-| 20  | a silver chain from ring to wrist           |         |      |
+| d20 | Feature                                          | Implies | Slot |
+| --- | ------------------------------------------------ | ------- | ---- |
+| 1   | arms coiled with bronze serpent bangles          |         |      |
+| 2   | fingers hooked like talons                       |         |      |
+| 3   | arms tattooed with leaping tigers                |         |      |
+| 4   | rope-scarred wrists                              |         |      |
+| 5   | a missing fingertip                              |         |      |
+| 6   | strong, sun-burnt arms                           | STR+    |      |
+| 7   | palms painted with staring red eyes              |         |      |
+| 8   | fingertips dipped in gold paint                  |         |      |
+| 9   | a blue lotus tattooed on the wrist               |         |      |
+| 10  | a burned, puckered forearm                       |         |      |
+| 11  | a lion's-claw scar raked across one forearm      |         |      |
+| 12  | thin, bird-boned wrists                          | STR-    |      |
+| 13  | a brass armlet above the elbow                   |         |      |
+| 14  | long black nails filed to claw-points            |         |      |
+| 15  | nails bitten to the quick                        |         |      |
+| 16  | arms thin as reeds, jangling with copper bangles | STR-    |      |
+| 17  | deft, quick fingers                              | AGI+    |      |
+| 18  | a whip-scar across the knuckles                  |         |      |
+| 19  | heavy, muscular forearms                         | STR+    |      |
+| 20  | a silver chain from ring to wrist                |         |      |
 
 ### Female 9. Build
 
 | d20 | Feature                                       | Implies | Slot  |
 | --- | --------------------------------------------- | ------- | ----- |
-| 1   | a gaunt, half-starved frame                   | STA-    | build |
+| 1   | a gaunt frame, all ribs and sinew             | STA-    | build |
 | 2   | skin tattooed from neck to ankle              |         |       |
 | 3   | broad, strong shoulders                       | STR+    | build |
 | 4   | a stocky, square frame                        | STA+    | build |
@@ -490,14 +490,14 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 9   | a lithe, supple frame                         | AGI+    | build |
 | 10  | a small, sparrow-boned frame                  | STR-    | build |
 | 11  | a full, voluptuous figure                     |         | build |
-| 12  | a hunched, crooked spine                      |         | build |
+| 12  | a great hunched back                          |         | build |
 | 13  | a tall, willowy figure                        |         | build |
 | 14  | a barrel-chested frame                        | STA+    | build |
 | 15  | a sun-browned, hard body                      | STA+    | build |
 | 16  | favours one side, from an old knife wound     |         |       |
 | 17  | a soft, pale body                             | STR-    | build |
 | 18  | a tiny frame, barely chest-high to the others |         | build |
-| 19  | a frail, sickly frame                         | STA-    | build |
+| 19  | a frail frame, pale as a moth                 | STA-    | build |
 | 20  | a powerful, muscled frame                     | STR+    | build |
 
 ### Female 10. Habit
