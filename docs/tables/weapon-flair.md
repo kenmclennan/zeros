@@ -110,7 +110,7 @@ Each occupation's weapon belongs to one family:
 | 17  | sheath fringed with horsehair                       |
 | 18  | scabbard with a brass mouth shaped like gaping jaws |
 | 19  | sheath patched from three different hides           |
-| 20  | scabbard of eelskin bound with red thread           |
+| 20  | scabbard painted with a great black spider          |
 
 ## Hafted: Head
 
@@ -131,7 +131,7 @@ Each occupation's weapon belongs to one family:
 | 13  | head shaped like ram's horns                 |
 | 14  | head inset with river pebbles                |
 | 15  | head with a dark stain soaked deep into it   |
-| 16  | head shaped like a fish's gaping mouth       |
+| 16  | head carved as an elephant with raised trunk |
 | 17  | head ringed with tiny bronze bells           |
 | 18  | head carved with a leering demon face        |
 | 19  | head of raw granite lashed in place          |
@@ -196,7 +196,7 @@ Each occupation's weapon belongs to one family:
 | 3   | carved with an owner's rune                |
 | 4   | marked with a red handprint                |
 | 5   | notched for every skull it has cracked     |
-| 6   | painted with a staring eye                 |
+| 6   | painted with a red octopus                 |
 | 7   | stamped with a smith's lion mark           |
 | 8   | carved with a curse against thieves        |
 | 9   | marked with a toad sigil                   |
@@ -253,7 +253,7 @@ Each occupation's weapon belongs to one family:
 | 10  | shaft carved with tally marks                      |
 | 11  | shaft painted in blue and white bands              |
 | 12  | shaft of rough, unpeeled sapling                   |
-| 13  | shaft wrapped in fish-skin for grip                |
+| 13  | shaft wrapped in lizard-hide for grip              |
 | 14  | shaft carved with a serpent coiling up to the head |
 | 15  | shaft of dark, oiled ironwood                      |
 | 16  | shaft inlaid with strips of bone                   |
@@ -325,7 +325,7 @@ Each occupation's weapon belongs to one family:
 | 7   | made of glossy black bamboo                  |
 | 8   | carved with running gazelles                 |
 | 9   | stained blue with woad                       |
-| 10  | wrapped in fish-skin                         |
+| 10  | wrapped in spotted hyena-hide                |
 | 11  | decorated with tiny bronze studs             |
 | 12  | made of pale, polished ivory                 |
 | 13  | carved with a serpent along its length       |
@@ -428,7 +428,7 @@ On the printed sheet the leading word "missiles" becomes the weapon's ammunition
 | 8   | bound with red-dyed cord                    |
 | 9   | marked with an owner's rune                 |
 | 10  | hung with a little clay charm               |
-| 11  | painted with a staring eye                  |
+| 11  | painted with a hooting owl                  |
 | 12  | bound in black eelskin                      |
 | 13  | tied with a lock of a lover's hair          |
 | 14  | wrapped in a strip of temple banner         |
