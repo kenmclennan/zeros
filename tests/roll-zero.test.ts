@@ -1,14 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { descriptionTables, rollZero } from "../src/domain/index.js";
-import { defaultTail, descriptionRolls, script, scriptedDice } from "./helpers.js";
+import { defaultTail, descriptionRolls, flairRolls, script, scriptedDice } from "./helpers.js";
 
 describe("rollZero", () => {
   it("rolls in the stated order", () => {
-    const values = [...Array(18).fill(3), 7, 2, ...defaultTail, ...descriptionRolls];
+    const values = [...Array(18).fill(3), 7, 2, ...defaultTail, ...descriptionRolls, ...flairRolls];
     const dice = scriptedDice(values);
     rollZero(dice);
     expect(dice.sidesAsked.slice(0, 20)).toEqual([...Array(18).fill(6), 30, 4]);
-    expect(dice.consumed()).toBe(35);
+    expect(dice.consumed()).toBe(38);
   });
 
   it("sums three d6 per ability in strength-to-luck order", () => {
@@ -23,6 +23,7 @@ describe("rollZero", () => {
       1,
       ...defaultTail,
       ...descriptionRolls,
+      ...flairRolls,
     ];
     const zero = rollZero(scriptedDice(values));
     expect(zero.abilities.strength.score).toBe(3);
@@ -35,16 +36,16 @@ describe("rollZero", () => {
 
   it("rolls the new fields after call 20", () => {
     const tail = [...Array(18).fill(6), 30, 4, 79, 100, 12, 12, 12, 12, 12, 6, 2, 100, 100];
-    const featureSides = [10, 20, 10, 20];
+    const featureSides = [10, 20, 10, 20, 6, 5, 20];
     const plain = scriptedDice(script({}, 1, 1));
     rollZero(plain);
     expect(plain.sidesAsked).toEqual([...tail, ...featureSides]);
-    expect(plain.consumed()).toBe(35);
+    expect(plain.consumed()).toBe(38);
 
     const nickname = scriptedDice(script({}, 1, 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 40, 1]));
     rollZero(nickname);
     expect(nickname.sidesAsked).toEqual([...tail, 100, ...featureSides]);
-    expect(nickname.consumed()).toBe(36);
+    expect(nickname.consumed()).toBe(39);
 
     const fixed = scriptedDice(script({}, 1, 1, [1, 1, 1, 1, 1, 1, 1, 1, 1, 100]));
     rollZero(fixed, { alignment: "neutral" });
@@ -54,10 +55,40 @@ describe("rollZero", () => {
   it("keeps the first 20 outcomes", () => {
     const first = script({ strength: 13, luck: 4 }, 12, 3, []).slice(0, 20);
     const a = rollZero(
-      scriptedDice([...first, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 100, ...descriptionRolls]),
+      scriptedDice([
+        ...first,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        100,
+        ...descriptionRolls,
+        ...flairRolls,
+      ]),
     );
     const b = rollZero(
-      scriptedDice([...first, 79, 100, 12, 12, 12, 12, 12, 6, 2, 100, 100, ...descriptionRolls]),
+      scriptedDice([
+        ...first,
+        79,
+        100,
+        12,
+        12,
+        12,
+        12,
+        12,
+        6,
+        2,
+        100,
+        100,
+        ...descriptionRolls,
+        ...flairRolls,
+      ]),
     );
     expect(a.abilities).toEqual(b.abilities);
     expect(a.hitPoints).toBe(b.hitPoints);
@@ -68,11 +99,15 @@ describe("rollZero", () => {
   it("rolls the features last", () => {
     const dice = scriptedDice(script({}, 1, 1));
     rollZero(dice);
-    expect(dice.sidesAsked.slice(-4)).toEqual([10, 20, 10, 20]);
+    expect(dice.sidesAsked.slice(-7, -3)).toEqual([10, 20, 10, 20]);
 
-    const reroll = scriptedDice(script({}, 1, 1, defaultTail).slice(0, -4).concat([1, 1, 1, 2, 1]));
+    const reroll = scriptedDice(
+      script({}, 1, 1, defaultTail)
+        .slice(0, -7)
+        .concat([1, 1, 1, 2, 1, ...flairRolls]),
+    );
     rollZero(reroll);
-    expect(reroll.sidesAsked.slice(-5)).toEqual([10, 20, 10, 10, 20]);
+    expect(reroll.sidesAsked.slice(-8, -3)).toEqual([10, 20, 10, 10, 20]);
 
     const female = scriptedDice(script({}, 1, 1, [1, 1, 1, 1, 1, 1, 1, 1, 2, 1, 100]));
     const zero = rollZero(female);

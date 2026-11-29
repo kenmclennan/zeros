@@ -26,8 +26,10 @@ describe("name", () => {
 
   it("draws the nickname only on 1-40", () => {
     const withNickname = name([1, 1, 40, 3]);
-    expect(withNickname.dice.sidesAsked.slice(28)).toEqual([2, 100, 100, 100, 10, 20, 10, 20]);
+    expect(withNickname.dice.sidesAsked.slice(28)).toEqual([
+      2, 100, 100, 100, 10, 20, 10, 20, 6, 5, 20,
+    ]);
     const without = name([1, 1, 41]);
-    expect(without.dice.sidesAsked.slice(28)).toEqual([2, 100, 100, 10, 20, 10, 20]);
+    expect(without.dice.sidesAsked.slice(28)).toEqual([2, 100, 100, 10, 20, 10, 20, 6, 5, 20]);
   });
 });

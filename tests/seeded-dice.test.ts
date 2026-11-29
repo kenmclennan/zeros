@@ -95,6 +95,7 @@ describe("seeded dice", () => {
         "sex": "female",
         "speed": 30,
         "traits": [],
+        "weaponFlair": "haft studded with copper nails",
       }
     `);
     expect(rollZero(createSeededDice(2))).toMatchInlineSnapshot(`
@@ -187,6 +188,7 @@ describe("seeded dice", () => {
         "sex": "female",
         "speed": 30,
         "traits": [],
+        "weaponFlair": "called "the Gods' Own Luck"",
       }
     `);
   });
@@ -220,6 +222,10 @@ describe("seeded dice", () => {
       20,
     ];
     for (const s of sides) values.push(recorder.roll(s));
+    const kind = recorder.roll(6);
+    values.push(kind);
+    if (kind !== 1) values.push(recorder.roll(5));
+    values.push(recorder.roll(20));
     expect(rollZero(scriptedDice(values))).toEqual(rollZero(createSeededDice(1)));
   });
 

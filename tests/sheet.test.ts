@@ -17,7 +17,7 @@ const golden = `+--------------------------------------------------------------+
 +-------------------------------------+------------------------+
 | SAVES      Reflex +1   Fortitude +0   Will +0                |
 | ATTACK     Melee +0    Missile +1                            |
-| WEAPON     Staff, 1d4                                        |
+| WEAPON     Staff, 1d4; haft studded with copper nails        |
 +--------------------------------------------------------------+
 | EQUIPMENT  Empty flask of hammered copper                    |
 | TRADE      Wax tablet & bronze stylus                        |

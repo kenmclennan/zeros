@@ -51,14 +51,14 @@ describe("occupation", () => {
     };
     const two = rolled(physicianRow, [2]);
     expect(two.zero.occupation.tradeGoods).toBe("2 doses of healing salve (1 hp each)");
-    expect(two.dice.consumed()).toBe(36);
-    expect(two.dice.sidesAsked.at(-5)).toBe(3);
+    expect(two.dice.consumed()).toBe(39);
+    expect(two.dice.sidesAsked.at(-8)).toBe(3);
     expect(rolled(physicianRow, [1]).zero.occupation.tradeGoods).toBe(
       "1 dose of healing salve (1 hp each)",
     );
     for (const roll of [physicianRow - 1, physicianRow + 1]) {
       const { zero, dice } = rolled(roll, []);
-      expect(dice.consumed()).toBe(35);
+      expect(dice.consumed()).toBe(38);
       expect(zero.occupation.tradeGoods).toBe(occupationTable[roll - 1]?.tradeGoods);
     }
   });
