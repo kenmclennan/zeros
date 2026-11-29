@@ -19,7 +19,7 @@ function json(...args: string[]) {
 const golden = `Seed: 1
 
 Pashai - female, Lawful Philosopher
-Features: has a bone pin through the ear; a kilt of woven grass
+Features: a bone pin through one ear; a kilt of woven grass
 STR  9 (+0)  AGI 14 (+1)  STA 12 (+0)
 PER 12 (+0)  INT  6 (-1)  LCK  5 (-2)
 HP 4  AC 11  Init +1  Speed 30
@@ -77,7 +77,7 @@ describe("cli", () => {
       "zeros",
     ]);
     expect(out.zeros[0].features).toEqual([
-      { category: "Adornment and Marks", feature: "has a bone pin through the ear" },
+      { category: "Adornment and Marks", feature: "a bone pin through one ear" },
       { category: "Garb", feature: "a kilt of woven grass" },
     ]);
     expect(Object.keys(out.zeros[0]).at(-1)).toBe("weaponFlair");

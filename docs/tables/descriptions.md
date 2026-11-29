@@ -152,12 +152,12 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 2   | swaggers, thumbs in belt             |         |
 | 3   | shambles along                       | AGI-    |
 | 4   | back straight as a spear-shaft       |         |
-| 5   | stooped                              |         |
+| 5   | a stooped back                       |         |
 | 6   | prowls with a panther's easy stride  | AGI+    |
 | 7   | plods with a heavy, deliberate tread |         |
 | 8   | lumbers like a bull                  | STR+    |
 | 9   | paces like a caged lion              |         |
-| 10  | watchfully still                     |         |
+| 10  | stands watchfully still              |         |
 | 11  | cringes like a beaten dog            |         |
 | 12  | rolls along on bow legs              |         |
 | 13  | a light, quick step                  | AGI+    |
@@ -252,7 +252,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 2   | cracks knuckles when idle                        |         |
 | 3   | mutters to the gods                              |         |
 | 4   | picks teeth with a splinter of bone              |         |
-| 5   | never sits with back to a door                   |         |
+| 5   | never sits with their back to a door             |         |
 | 6   | spits before speaking                            |         |
 | 7   | counts coins over and over                       |         |
 | 8   | bellows drinking songs                           |         |
@@ -311,28 +311,28 @@ Every zero gets two features from two different categories of its sex's set: rol
 
 ### Female 2. Adornment and Marks
 
-| d20 | Feature                                            | Implies |
-| --- | -------------------------------------------------- | ------- |
-| 1   | ear pendants of beaten copper                      |         |
-| 2   | a brass nose-ring                                  |         |
-| 3   | tattooed in ochre and woad                         |         |
-| 4   | wears a necklace of animal teeth                   |         |
-| 5   | wrists adorned with silver bangles                 |         |
-| 6   | eyelids painted gold                               |         |
-| 7   | chin tattooed with blue dots                       |         |
-| 8   | lips stained with berry juice                      |         |
-| 9   | wears a heavy copper torc                          |         |
-| 10  | wears a necklace of glittering beetle-wings        |         |
-| 11  | face smeared with temple ash                       |         |
-| 12  | has a third eye painted on the brow                |         |
-| 13  | has a livid scar from brow to jaw                  |         |
-| 14  | anklets of tiny bells that chime with each step    |         |
-| 15  | has a bone pin through the ear                     |         |
-| 16  | an amber bead hangs from a thong around their neck |         |
-| 17  | cheeks bear ritual scars                           |         |
-| 18  | wears a bronze amulet of a grinning demon's head   |         |
-| 19  | bears a skull-shaped mole                          |         |
-| 20  | wears a coral charm bracelet against ill-luck      |         |
+| d20 | Feature                                         | Implies |
+| --- | ----------------------------------------------- | ------- |
+| 1   | ear pendants of beaten copper                   |         |
+| 2   | a brass nose-ring                               |         |
+| 3   | tattoos of ochre and woad                       |         |
+| 4   | a necklace of animal teeth                      |         |
+| 5   | silver bangles on both wrists                   |         |
+| 6   | eyelids painted gold                            |         |
+| 7   | a chin tattooed with blue dots                  |         |
+| 8   | lips stained with berry juice                   |         |
+| 9   | a heavy copper torc                             |         |
+| 10  | a necklace of glittering beetle-wings           |         |
+| 11  | a face smeared with temple ash                  |         |
+| 12  | a third eye painted on the brow                 |         |
+| 13  | a livid scar from brow to jaw                   |         |
+| 14  | anklets of tiny bells that chime with each step |         |
+| 15  | a bone pin through one ear                      |         |
+| 16  | an amber bead on a thong at the throat          |         |
+| 17  | ritual scars on both cheeks                     |         |
+| 18  | a bronze amulet of a grinning demon's head      |         |
+| 19  | a skull-shaped mole                             |         |
+| 20  | a coral charm bracelet against ill-luck         |         |
 
 ### Female 3. Face
 
@@ -414,7 +414,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | d20 | Feature                         | Implies |
 | --- | ------------------------------- | ------- |
 | 1   | a swinging, long-legged stride  | AGI+    |
-| 2   | stooped                         |         |
+| 2   | a stooped back                  |         |
 | 3   | a furtive, slinking manner      |         |
 | 4   | a light, springing step         | AGI+    |
 | 5   | sways like a cobra              | AGI+    |
@@ -503,7 +503,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 13  | a tall, willowy figure                        |         |
 | 14  | a barrel-chested frame                        | STA+    |
 | 15  | a sun-browned, hard body                      | STA+    |
-| 16  | a side still favoured after a knifing         |         |
+| 16  | favours one side, from an old knife wound     |         |
 | 17  | a soft, pale body                             | STR-    |
 | 18  | a tiny frame, barely chest-high to the others |         |
 | 19  | a frail, sickly frame                         | STA-    |
@@ -517,7 +517,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 2   | tosses their mane like a war-banner    |         |
 | 3   | hums old cradle-songs                  |         |
 | 4   | mutters charms under the breath        |         |
-| 5   | never sits with back to a door         |         |
+| 5   | never sits with their back to a door   |         |
 | 6   | snarls at anyone who stands too close  |         |
 | 7   | haggles over everything                |         |
 | 8   | counts and recounts coins              |         |

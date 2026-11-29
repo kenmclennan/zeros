@@ -116,7 +116,7 @@ Each occupation's weapon belongs to one family:
 
 | d20 | Entry                                        |
 | --- | -------------------------------------------- |
-| 1   | head forged as a snarling bear               |
+| 1   | head carved as a snarling bear               |
 | 2   | head of green-crusted bronze                 |
 | 3   | head studded with flint chips                |
 | 4   | head ringed with copper nails                |
@@ -417,25 +417,25 @@ Each occupation's weapon belongs to one family:
 | d20 | Entry                                       |
 | --- | ------------------------------------------- |
 | 1   | wrapped in shagreen where the hand grips it |
-| 2   | decorated with a carved grinning monkey     |
+| 2   | daubed with red ochre                       |
 | 3   | worn smooth by a lifetime of use            |
-| 4   | studded with tiny copper nails              |
+| 4   | wound with bright copper wire               |
 | 5   | stained dark with something old             |
-| 6   | fitted with grips of polished black horn    |
+| 6   | tied with a scrap of purple silk            |
 | 7   | hung with a lucky blue bead                 |
 | 8   | bound with red-dyed cord                    |
 | 9   | marked with an owner's rune                 |
-| 10  | fitted with carved walrus ivory             |
+| 10  | hung with a little clay charm               |
 | 11  | painted with a staring eye                  |
 | 12  | bound in black eelskin                      |
-| 13  | threaded with a thin silver wire            |
+| 13  | tied with a lock of a lover's hair          |
 | 14  | wrapped in a strip of temple banner         |
-| 15  | decorated with a little bronze toad         |
+| 15  | hung with a tiny bronze toad                |
 | 16  | tied with a horsetail tassel                |
-| 17  | carved with a coiled serpent                |
+| 17  | painted with a coiled serpent               |
 | 18  | scorched black but still serviceable        |
-| 19  | fitted with pieces of green-stained bone    |
-| 20  | stamped with a bull's head                  |
+| 19  | strung with green-stained bone beads        |
+| 20  | marked with a bull's head in red paint      |
 
 ## History
 
