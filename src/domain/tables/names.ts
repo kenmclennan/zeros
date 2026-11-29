@@ -9,6 +9,8 @@ export const nicknameRules: Readonly<Record<string, NicknameRule>> = {
   "the Mighty": { needs: "strength" },
   "the Strong": { needs: "strength" },
   "the Ox": { needs: "strength" },
+  "the Bull": { needs: "strength" },
+  "the Bear": { needs: "strength" },
   "the Quick": { needs: "agility" },
   "the Swift": { needs: "agility" },
   "the Brilliant": { needs: "intelligence" },

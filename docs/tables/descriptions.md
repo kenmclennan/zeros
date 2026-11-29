@@ -505,7 +505,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | d20 | Feature                               | Implies | Slot  |
 | --- | ------------------------------------- | ------- | ----- |
 | 1   | chews a sliver of resin               |         |       |
-| 2   | tosses their mane like a war-banner   |         |       |
+| 2   | tosses their mane like a war-banner   |         | hair  |
 | 3   | hums old cradle-songs                 |         | voice |
 | 4   | mutters charms under the breath       |         | voice |
 | 5   | never sits with their back to a door  |         |       |

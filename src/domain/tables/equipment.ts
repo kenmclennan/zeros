@@ -1,4 +1,12 @@
-export type ItemKind = "net" | "torch" | "hammer" | "rope" | "waterskin" | "oil-lamp" | "manacles";
+export type ItemKind =
+  | "net"
+  | "torch"
+  | "hammer"
+  | "rope"
+  | "waterskin"
+  | "oil-lamp"
+  | "manacles"
+  | "lamp-oil";
 
 const equipmentKindRules: readonly (readonly [RegExp, ItemKind])[] = [
   [/^Fishing net/, "net"],
@@ -8,6 +16,7 @@ const equipmentKindRules: readonly (readonly [RegExp, ItemKind])[] = [
   [/^Waterskin/, "waterskin"],
   [/^Clay oil lamp/, "oil-lamp"],
   [/manacle/i, "manacles"],
+  [/^(Clay )?[Ff]lask of .*oil/, "lamp-oil"],
 ];
 
 export function equipmentKind(item: string): ItemKind | undefined {

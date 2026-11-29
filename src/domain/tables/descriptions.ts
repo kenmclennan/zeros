@@ -509,7 +509,7 @@ export const femaleDescriptions: readonly DescriptionCategory[] = [
     name: "Habit",
     features: [
       { text: "chews a sliver of resin" },
-      { text: "tosses their mane like a war-banner" },
+      { text: "tosses their mane like a war-banner", slot: "hair" },
       { text: "hums old cradle-songs", slot: "voice" },
       { text: "mutters charms under the breath", slot: "voice" },
       { text: "never sits with their back to a door" },

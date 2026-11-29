@@ -525,6 +525,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Club",
     fightsAs: "Club",
     tradeGoods: "Amphora of lamp oil sealed with pitch",
+    tradeGoodsKind: "lamp-oil",
   },
   {
     from: 81,
@@ -598,6 +599,7 @@ export const occupationTable: readonly OccupationRow[] = [
     weapon: "Club (torch)",
     fightsAs: "Club",
     tradeGoods: "Flask of oil",
+    tradeGoodsKind: "lamp-oil",
     weaponKind: "torch",
   },
   {
