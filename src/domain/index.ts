@@ -17,5 +17,15 @@ export { equipmentTable } from "./tables/equipment.js";
 export { type Augur, augurTable, type LuckTarget } from "./tables/lucky-roll.js";
 export { femaleNames, maleNames, nicknames } from "./tables/names.js";
 export { type OccupationRow, occupationTable } from "./tables/occupations.js";
+export {
+  type FlairTable,
+  type WeaponFamily,
+  weaponFamilyLabels,
+  weaponHistory,
+  weaponNicknames,
+  weaponOddments,
+  weaponPartTables,
+} from "./tables/weapon-flair.js";
 export { type WeaponRow, weaponTable } from "./tables/weapons.js";
+export { weaponFamily } from "./weapon-flair.js";
 export { type RollOptions, rollZero, type Zero } from "./zero.js";

@@ -3,7 +3,7 @@ import { parseCli } from "../src/adapters/cli/args.js";
 import { run } from "../src/adapters/cli/run.js";
 import { createSeededDice } from "../src/adapters/seeded-dice.js";
 import { abilityNames, type Dice, rollZero } from "../src/domain/index.js";
-import { defaultTail, descriptionRolls, scriptedDice } from "./helpers.js";
+import { defaultTail, descriptionRolls, flairRolls, scriptedDice } from "./helpers.js";
 
 function runCli(...argv: string[]) {
   let out = "";
@@ -47,6 +47,7 @@ describe("heroic", () => {
       1,
       ...defaultTail,
       ...descriptionRolls,
+      ...flairRolls,
     ]);
     const zero = rollZero(dice, { heroicChance: 100 });
     expect(zero.abilities.strength.score).toBe(15);
@@ -128,6 +129,7 @@ describe("heroic", () => {
       1,
       ...defaultTail,
       ...descriptionRolls,
+      ...flairRolls,
     ]);
     const atZero = rollZero(at, { heroicChance: 50 });
     expect(at.sidesAsked[0]).toBe(100);
@@ -143,6 +145,7 @@ describe("heroic", () => {
       1,
       ...defaultTail,
       ...descriptionRolls,
+      ...flairRolls,
     ]);
     const aboveZero = rollZero(above, { heroicChance: 50 });
     expect(above.sidesAsked[0]).toBe(100);
@@ -160,6 +163,7 @@ describe("heroic", () => {
       1,
       ...defaultTail,
       ...descriptionRolls,
+      ...flairRolls,
     ]);
     rollZero(zero, { heroicChance: 0 });
     expect(zero.sidesAsked.slice(0, 18).every((s) => s === 6)).toBe(true);

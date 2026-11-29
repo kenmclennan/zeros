@@ -19,6 +19,7 @@ import {
   rollRace,
   traitsFor,
 } from "./race.js";
+import { rollWeaponFlair } from "./weapon-flair.js";
 
 export interface Zero {
   abilities: Record<AbilityName, AbilityScore>;
@@ -46,6 +47,7 @@ export interface Zero {
   sex: Sex;
   name: ZeroName;
   features: Feature[];
+  weaponFlair: string;
 }
 
 export interface RollOptions {
@@ -98,6 +100,7 @@ export function rollZero(dice: Dice, options: RollOptions = {}): Zero {
   const name = rollName(dice, sex);
   const tradeGoods = expandTradeGoods(occupation.tradeGoods, dice);
   const features = rollFeatures(dice, sex, rolled);
+  const weaponFlair = rollWeaponFlair(dice, occupation.weapon.written);
 
   const bonus = (field: Parameters<typeof luckBonus>[1]) => luckBonus(luckyRoll, field);
 
@@ -140,5 +143,6 @@ export function rollZero(dice: Dice, options: RollOptions = {}): Zero {
     sex,
     name,
     features,
+    weaponFlair,
   };
 }

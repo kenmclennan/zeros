@@ -26,26 +26,26 @@ HP 4  AC 11  Init +1  Speed 30
 Attack: melee +0, missile +1
 Saves: Ref +1  Fort +0  Will +0
 Lucky roll: 12 (-2) Born in a smuggler's tunnel: Find secret doors
-Weapon: Staff, 1d4
+Weapon: Staff, 1d4; haft studded with copper nails
 Trade goods: Wax tablet & bronze stylus
 Equipment: Empty flask of hammered copper
 Copper: 29
 Languages: Common (reads and writes)
 XP: 0
 
-Markeen the Truthful - male, Lawful Fisher of the Reeds
-Features: hunches like a vulture; huge, knotted knuckles
-STR 13 (+1)  AGI  6 (-1)  STA  8 (-1)
-PER  7 (-1)  INT 11 (+0)  LCK 13 (+1)
-HP 1  AC 9  Init -1  Speed 30
-Attack: melee +1, missile -1
-Saves: Ref -1  Fort -1  Will -1
-Lucky roll: 13 (+1) Seventh child of a witch: Spellcasting rolls
-Weapon: Spear, 1d8
-Trade goods: Reed basket of dried river-crabs
-Equipment: Pouch of jagged bone caltrops
-Copper: 56
-Languages: Common (reads and writes)
+Nin - female, Lawful Foreign Mercenary
+Features: rope-scarred wrists; a voice sweet as honey
+STR  6 (-1)  AGI  8 (-1)  STA  7 (-1)
+PER 11 (+0)  INT 13 (+1)  LCK 10 (+0)
+HP 3  AC 9  Init -1  Speed 30
+Attack: melee -1, missile -1
+Saves: Ref -1  Fort -1  Will +0
+Lucky roll: 29 (+0) Raised in a caravanserai: Number of languages
+Weapon: Longsword, 1d8; called "the Gods' Own Luck"
+Trade goods: Hide armor of patched crocodile-skin
+Equipment: Horn banded in brass
+Copper: 37
+Languages: Common +1 extra (reads and writes)
 XP: 0
 `;
 
@@ -80,7 +80,7 @@ describe("cli", () => {
       { category: "Adornment and Marks", feature: "has a bone pin through the ear" },
       { category: "Garb", feature: "a kilt of woven grass" },
     ]);
-    expect(Object.keys(out.zeros[0]).at(-1)).toBe("features");
+    expect(Object.keys(out.zeros[0]).at(-1)).toBe("weaponFlair");
     expect(json("roll", "--seed", "1").zeros).toHaveLength(1);
   });
 

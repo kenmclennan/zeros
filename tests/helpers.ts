@@ -49,6 +49,8 @@ export interface Scores {
 
 export const descriptionRolls = [1, 1, 2, 1];
 
+export const flairRolls = [2, 1, 1];
+
 export const defaultTail = [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 100];
 
 export function script(
@@ -77,5 +79,6 @@ export function script(
     hitDie,
     ...tail,
     ...descriptionRolls,
+    ...flairRolls,
   ];
 }

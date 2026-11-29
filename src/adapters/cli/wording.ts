@@ -26,7 +26,7 @@ export function luckyRollText(zero: Zero): string {
 }
 
 export function weaponText(zero: Zero): string {
-  return `${zero.occupation.weapon.written}, ${zero.occupation.weapon.damage}`;
+  return `${zero.occupation.weapon.written}, ${zero.occupation.weapon.damage}; ${zero.weaponFlair}`;
 }
 
 const racePrefixes: Readonly<Record<Zero["race"], string>> = {
