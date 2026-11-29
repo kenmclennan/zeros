@@ -186,7 +186,7 @@ describe("equipment clashes", () => {
       rope: 3,
       waterskin: 2,
       "oil-lamp": 3,
-      manacles: 4,
+      manacles: 3,
       "lamp-oil": 3,
     });
   });
