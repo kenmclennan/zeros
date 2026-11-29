@@ -211,7 +211,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 11  | six fingers on one hand                    |         |
 | 12  | long, apish arms                           |         |
 | 13  | fingers loaded with glittering glass rings |         |
-| 14  | a serpent tattooed on one arm              |         |
+| 14  | an octopus tattooed coiling round one arm  |         |
 | 15  | arms painted with stripes of red ochre     |         |
 | 16  | tremulous, palsied hands                   | AGI-    |
 | 17  | a withered left arm                        | STR-    |
@@ -397,7 +397,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 7   | a shift of shimmering silver cloth                           |         |
 | 8   | a purple wrap pinned with a bronze sunburst brooch           |         |
 | 9   | a quilted robe embroidered with dragons                      |         |
-| 10  | a snakeskin vest laced up the front                          |         |
+| 10  | a shagreen vest laced up the front                           |         |
 | 11  | a white robe slit to the hip                                 |         |
 | 12  | a dress of stitched gazelle hide                             |         |
 | 13  | a sky-blue mantle edged with fur                             |         |
@@ -471,7 +471,7 @@ Every zero gets two features from two different categories of its sex's set: rol
 | 6   | strong, sun-burnt arms                      | STR+    |
 | 7   | palms painted with staring red eyes         |         |
 | 8   | fingertips dipped in gold paint             |         |
-| 9   | a snake tattooed on the wrist               |         |
+| 9   | a blue lotus tattooed on the wrist          |         |
 | 10  | a burned, puckered forearm                  |         |
 | 11  | a lion's-claw scar raked across one forearm |         |
 | 12  | thin, bird-boned wrists                     | STR-    |
