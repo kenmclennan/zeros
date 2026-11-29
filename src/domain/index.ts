@@ -20,6 +20,7 @@ export { type OccupationRow, occupationTable } from "./tables/occupations.js";
 export {
   type FlairTable,
   type WeaponFamily,
+  weaponAmmunitionNouns,
   weaponFamilyLabels,
   weaponHistory,
   weaponNicknames,

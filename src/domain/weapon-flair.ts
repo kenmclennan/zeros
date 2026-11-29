@@ -1,6 +1,7 @@
 import type { Dice } from "./ports/dice.js";
 import {
   type WeaponFamily,
+  weaponAmmunitionNouns,
   weaponFamilyLabels,
   weaponHistory,
   weaponNicknames,
@@ -29,7 +30,7 @@ function entryAt(entries: readonly string[], rolled: number): string {
   return entry;
 }
 
-function rollDetail(dice: Dice, family: WeaponFamily): string {
+function rollDetail(dice: Dice, family: WeaponFamily, weaponLabel: string): string {
   if (family === "oddments") {
     const part = dice.roll(oddmentDieSides);
     return entryAt(part === oddmentPart ? weaponOddments : weaponHistory, dice.roll(entryDieSides));
@@ -38,7 +39,10 @@ function rollDetail(dice: Dice, family: WeaponFamily): string {
   if (part === historyPart) return entryAt(weaponHistory, dice.roll(entryDieSides));
   const table = weaponPartTables[family][part - 1];
   if (table === undefined) throw new RangeError(`weapon part ${part} out of range`);
-  return entryAt(table.entries, dice.roll(entryDieSides));
+  const entry = entryAt(table.entries, dice.roll(entryDieSides));
+  const noun = weaponAmmunitionNouns[weaponLabel];
+  if (table.name === "Ammunition" && noun !== undefined) return entry.replace(/^missiles/, noun);
+  return entry;
 }
 
 export function rollWeaponFlair(dice: Dice, weaponLabel: string): string {
@@ -46,5 +50,5 @@ export function rollWeaponFlair(dice: Dice, weaponLabel: string): string {
   if (dice.roll(kindDieSides) === nicknameKind) {
     return `called "${entryAt(weaponNicknames, dice.roll(entryDieSides))}"`;
   }
-  return rollDetail(dice, family);
+  return rollDetail(dice, family, weaponLabel);
 }

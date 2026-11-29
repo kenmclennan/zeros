@@ -9,8 +9,8 @@ Each occupation's weapon belongs to one family:
 - Blades: Dagger, Scimitar (longsword), Curved dagger, Knife (dagger), Short sword, Executioners Sword (2H), Longsword
 - Hafted: Staff, Axe, Hammer (club), Club, Hammer, Pick (handaxe), Stick (club), Pick (as club)
 - Spears: Spear, Javelin
-- Missile: Sling, Bow (short)
-- Oddments: Razor (dagger), Net (club), Stylus (dart), Club (brass knuckles), Whip, Pitchfork (spear), Chisel (dagger), Awl (dagger), Club (torch)
+- Missile: Bow (short)
+- Oddments: Sling, Razor (dagger), Net (club), Stylus (dart), Club (brass knuckles), Whip, Pitchfork (spear), Chisel (dagger), Awl (dagger), Club (torch)
 
 ## Blades: Hilt
 
@@ -363,6 +363,8 @@ Each occupation's weapon belongs to one family:
 | 20  | carried in a length of giant bamboo          |
 
 ## Missile: Ammunition
+
+On the printed sheet the leading word "missiles" becomes the weapon's ammunition noun: arrows for Bow (short).
 
 | d20 | Entry                                                  |
 | --- | ------------------------------------------------------ |
