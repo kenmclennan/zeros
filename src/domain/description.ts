@@ -40,6 +40,7 @@ export function rollFeatures(
   sex: Sex,
   abilities: Record<AbilityName, AbilityScore>,
   blockedSlots: readonly FeatureSlot[] = [],
+  offset = 0,
 ): Feature[] {
   const categories = descriptionTables[sex];
   const rolledCategories: number[] = [];
@@ -62,7 +63,7 @@ export function rollFeatures(
     usedCategories.push(index);
     const entry = categories[index];
     const rolled = dice.roll(featureDieSides);
-    const feature = entry && pickAllowed(entry.features, rolled, isAllowed);
+    const feature = entry && pickAllowed(entry.features, rolled, isAllowed, offset);
     if (entry === undefined || feature === undefined) throw new Error("description table is short");
     if (feature.slot !== undefined) takenSlots.push(feature.slot);
     features.push({ category: entry.name, feature: feature.text });
