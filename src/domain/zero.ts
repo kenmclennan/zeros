@@ -2,7 +2,15 @@ import { type AbilityName, type AbilityScore, abilityModifier, abilityNames } fr
 import { type Feature, rollFeatures } from "./description.js";
 import { type Alignment, rollAlignment, rollCopper, rollEquipment } from "./gear.js";
 import { type LuckyRoll, luckBonus, makeLuckyRoll } from "./luck.js";
-import { nicknameSlot, rollName, rollSex, type Sex, type ZeroName } from "./name.js";
+import {
+  nicknameSlot,
+  noUsedNames,
+  rollName,
+  rollSex,
+  type Sex,
+  type UsedNames,
+  type ZeroName,
+} from "./name.js";
 import {
   expandTradeGoods,
   type Occupation,
@@ -81,7 +89,24 @@ function rollHeroic(dice: Dice, chance: number): boolean {
   return dice.roll(heroicChanceSides) <= chance;
 }
 
+export function rollZeros(dice: Dice, count: number, options: RollOptions = {}): Zero[] {
+  const given = new Set<string>();
+  const nicknames = new Set<string>();
+  const zeros: Zero[] = [];
+  for (let i = 0; i < count; i++) {
+    const zero = rollZeroWith(dice, options, { given, nicknames });
+    given.add(zero.name.given);
+    if (zero.name.nickname !== null) nicknames.add(zero.name.nickname);
+    zeros.push(zero);
+  }
+  return zeros;
+}
+
 export function rollZero(dice: Dice, options: RollOptions = {}): Zero {
+  return rollZeroWith(dice, options, noUsedNames);
+}
+
+function rollZeroWith(dice: Dice, options: RollOptions, used: UsedNames): Zero {
   const heroic = rollHeroic(dice, options.heroicChance ?? 0);
   const rolled = {} as Record<AbilityName, AbilityScore>;
   for (const name of abilityNames) rolled[name] = rollAbility(dice, heroic);
@@ -97,7 +122,7 @@ export function rollZero(dice: Dice, options: RollOptions = {}): Zero {
   const copper = rollCopper(dice);
   const alignment = options.alignment ?? rollAlignment(dice);
   const sex = rollSex(dice);
-  const name = rollName(dice, sex, rolled);
+  const name = rollName(dice, sex, rolled, used);
   const tradeGoods = expandTradeGoods(occupation.tradeGoods, dice);
   const nameSlot = nicknameSlot(name.nickname);
   const blockedSlots = nameSlot === undefined ? claims.slots : [...claims.slots, nameSlot];

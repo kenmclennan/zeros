@@ -29,4 +29,4 @@ export {
 } from "./tables/weapon-flair.js";
 export { type WeaponRow, weaponTable } from "./tables/weapons.js";
 export { weaponFamily } from "./weapon-flair.js";
-export { type RollOptions, rollZero, type Zero } from "./zero.js";
+export { type RollOptions, rollZero, rollZeros, type Zero } from "./zero.js";

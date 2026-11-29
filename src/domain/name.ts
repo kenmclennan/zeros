@@ -36,19 +36,35 @@ function nicknameAllowed(nickname: string, abilities: Record<AbilityName, Abilit
   return needs === undefined || abilities[needs].modifier >= 1;
 }
 
+export interface UsedNames {
+  given: ReadonlySet<string>;
+  nicknames: ReadonlySet<string>;
+}
+
+export const noUsedNames: UsedNames = { given: new Set(), nicknames: new Set() };
+
 export function rollName(
   dice: Dice,
   sex: Sex,
   abilities: Record<AbilityName, AbilityScore>,
+  used: UsedNames = noUsedNames,
 ): ZeroName {
-  const given = entry(sex === "male" ? maleNames : femaleNames, dice.roll(nameSides));
+  const givenTable = sex === "male" ? maleNames : femaleNames;
+  const givenRoll = dice.roll(nameSides);
+  entry(givenTable, givenRoll);
+  const given =
+    pickAllowed(givenTable, givenRoll, (candidate) => !used.given.has(candidate)) ??
+    entry(givenTable, givenRoll);
   const takesNickname = dice.roll(nicknameChanceSides) <= nicknameChance;
   if (!takesNickname) return { given, nickname: null, display: given };
   const rolled = dice.roll(nameSides);
   entry(nicknames, rolled);
-  const nickname = pickAllowed(nicknames, rolled, (candidate) =>
-    nicknameAllowed(candidate, abilities),
-  );
+  const nickname =
+    pickAllowed(
+      nicknames,
+      rolled,
+      (candidate) => nicknameAllowed(candidate, abilities) && !used.nicknames.has(candidate),
+    ) ?? pickAllowed(nicknames, rolled, (candidate) => nicknameAllowed(candidate, abilities));
   if (nickname === undefined) throw new Error("nickname table has no allowed entry");
   return { given, nickname, display: `${given} ${nickname}` };
 }
