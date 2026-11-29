@@ -1,15 +1,14 @@
 import { type AbilityName, type AbilityScore, abilityModifier, abilityNames } from "./ability.js";
 import { type Feature, rollFeatures } from "./description.js";
-import {
-  type Alignment,
-  lookupEquipment,
-  rollAlignment,
-  rollCopper,
-  rollEquipmentRow,
-} from "./gear.js";
+import { type Alignment, rollAlignment, rollCopper, rollEquipment } from "./gear.js";
 import { type LuckyRoll, luckBonus, makeLuckyRoll } from "./luck.js";
-import { rollName, rollSex, type Sex, type ZeroName } from "./name.js";
-import { expandTradeGoods, type Occupation, rollOccupation } from "./occupation.js";
+import { nicknameSlot, rollName, rollSex, type Sex, type ZeroName } from "./name.js";
+import {
+  expandTradeGoods,
+  type Occupation,
+  occupationClaims,
+  rollOccupation,
+} from "./occupation.js";
 import type { Dice } from "./ports/dice.js";
 import {
   baseSpeed,
@@ -93,13 +92,16 @@ export function rollZero(dice: Dice, options: RollOptions = {}): Zero {
 
   const occupation = rollOccupation(dice);
   const race = rollRace(dice, options.demihumanChance ?? 0);
-  const equipment = lookupEquipment(rollEquipmentRow(dice));
+  const claims = occupationClaims(occupation);
+  const equipment = rollEquipment(dice, claims.itemKinds);
   const copper = rollCopper(dice);
   const alignment = options.alignment ?? rollAlignment(dice);
   const sex = rollSex(dice);
-  const name = rollName(dice, sex);
+  const name = rollName(dice, sex, rolled);
   const tradeGoods = expandTradeGoods(occupation.tradeGoods, dice);
-  const features = rollFeatures(dice, sex, rolled);
+  const nameSlot = nicknameSlot(name.nickname);
+  const blockedSlots = nameSlot === undefined ? claims.slots : [...claims.slots, nameSlot];
+  const features = rollFeatures(dice, sex, rolled, blockedSlots);
   const weaponFlair = rollWeaponFlair(dice, occupation.weapon.written);
 
   const bonus = (field: Parameters<typeof luckBonus>[1]) => luckBonus(luckyRoll, field);
