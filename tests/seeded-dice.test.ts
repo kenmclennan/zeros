@@ -48,7 +48,7 @@ describe("seeded dice", () => {
         "features": [
           {
             "category": "Adornment and Marks",
-            "feature": "has a bone pin through the ear",
+            "feature": "a bone pin through one ear",
           },
           {
             "category": "Garb",
@@ -145,7 +145,7 @@ describe("seeded dice", () => {
           },
           {
             "category": "Bearing",
-            "feature": "stooped",
+            "feature": "a stooped back",
           },
         ],
         "hitPoints": 1,

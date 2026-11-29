@@ -149,7 +149,7 @@ export const weaponPartTables: Readonly<
     {
       name: "Head",
       entries: [
-        "head forged as a snarling bear",
+        "head carved as a snarling bear",
         "head of green-crusted bronze",
         "head studded with flint chips",
         "head ringed with copper nails",
@@ -455,25 +455,25 @@ export const weaponPartTables: Readonly<
 
 export const weaponOddments: readonly string[] = [
   "wrapped in shagreen where the hand grips it",
-  "decorated with a carved grinning monkey",
+  "daubed with red ochre",
   "worn smooth by a lifetime of use",
-  "studded with tiny copper nails",
+  "wound with bright copper wire",
   "stained dark with something old",
-  "fitted with grips of polished black horn",
+  "tied with a scrap of purple silk",
   "hung with a lucky blue bead",
   "bound with red-dyed cord",
   "marked with an owner's rune",
-  "fitted with carved walrus ivory",
+  "hung with a little clay charm",
   "painted with a staring eye",
   "bound in black eelskin",
-  "threaded with a thin silver wire",
+  "tied with a lock of a lover's hair",
   "wrapped in a strip of temple banner",
-  "decorated with a little bronze toad",
+  "hung with a tiny bronze toad",
   "tied with a horsetail tassel",
-  "carved with a coiled serpent",
+  "painted with a coiled serpent",
   "scorched black but still serviceable",
-  "fitted with pieces of green-stained bone",
-  "stamped with a bull's head",
+  "strung with green-stained bone beads",
+  "marked with a bull's head in red paint",
 ];
 
 export const weaponHistory: readonly string[] = [
