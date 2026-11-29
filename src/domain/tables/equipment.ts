@@ -32,7 +32,7 @@ export const equipmentTable: readonly string[] = [
   "Fat tallow candle carved with runes",
   "10' chain with links scaled like a serpent",
   "10' chain of green-crusted bronze",
-  "10' chain of black iron ending in a broken manacle",
+  "10' chain of black iron ending in a bronze ring",
   "Lump of white chalk",
   "Stick of red ochre",
   "Lump of charcoal",
