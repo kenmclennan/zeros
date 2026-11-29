@@ -110,6 +110,7 @@ function rollZeroWith(dice: Dice, options: RollOptions, used: UsedNames): Zero {
   const heroic = rollHeroic(dice, options.heroicChance ?? 0);
   const rolled = {} as Record<AbilityName, AbilityScore>;
   for (const name of abilityNames) rolled[name] = rollAbility(dice, heroic);
+  const offset = abilityNames.reduce((sum, name) => sum + rolled[name].score, 0);
 
   const luckyRoll = makeLuckyRoll(dice.roll(luckyRollSides), rolled.luck.modifier);
   let hitDie = dice.roll(hitDieSides);
@@ -118,15 +119,15 @@ function rollZeroWith(dice: Dice, options: RollOptions, used: UsedNames): Zero {
   const occupation = rollOccupation(dice);
   const race = rollRace(dice, options.demihumanChance ?? 0);
   const claims = occupationClaims(occupation);
-  const equipment = rollEquipment(dice, claims.itemKinds);
+  const equipment = rollEquipment(dice, claims.itemKinds, offset);
   const copper = rollCopper(dice);
   const alignment = options.alignment ?? rollAlignment(dice);
   const sex = rollSex(dice);
-  const name = rollName(dice, sex, rolled, used);
+  const name = rollName(dice, sex, rolled, used, offset);
   const tradeGoods = expandTradeGoods(occupation.tradeGoods, dice);
   const nameSlot = nicknameSlot(name.nickname);
   const blockedSlots = nameSlot === undefined ? claims.slots : [...claims.slots, nameSlot];
-  const features = rollFeatures(dice, sex, rolled, blockedSlots);
+  const features = rollFeatures(dice, sex, rolled, blockedSlots, offset);
   const weaponFlair = rollWeaponFlair(dice, occupation.weapon.written);
 
   const bonus = (field: Parameters<typeof luckBonus>[1]) => luckBonus(luckyRoll, field);

@@ -48,12 +48,13 @@ export function rollName(
   sex: Sex,
   abilities: Record<AbilityName, AbilityScore>,
   used: UsedNames = noUsedNames,
+  offset = 0,
 ): ZeroName {
   const givenTable = sex === "male" ? maleNames : femaleNames;
   const givenRoll = dice.roll(nameSides);
   entry(givenTable, givenRoll);
   const given =
-    pickAllowed(givenTable, givenRoll, (candidate) => !used.given.has(candidate)) ??
+    pickAllowed(givenTable, givenRoll, (candidate) => !used.given.has(candidate), offset) ??
     entry(givenTable, givenRoll);
   const takesNickname = dice.roll(nicknameChanceSides) <= nicknameChance;
   if (!takesNickname) return { given, nickname: null, display: given };
@@ -64,7 +65,9 @@ export function rollName(
       nicknames,
       rolled,
       (candidate) => nicknameAllowed(candidate, abilities) && !used.nicknames.has(candidate),
-    ) ?? pickAllowed(nicknames, rolled, (candidate) => nicknameAllowed(candidate, abilities));
+      offset,
+    ) ??
+    pickAllowed(nicknames, rolled, (candidate) => nicknameAllowed(candidate, abilities), offset);
   if (nickname === undefined) throw new Error("nickname table has no allowed entry");
   return { given, nickname, display: `${given} ${nickname}` };
 }

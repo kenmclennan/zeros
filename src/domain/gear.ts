@@ -15,13 +15,18 @@ export function lookupEquipment(roll: number): string {
   return item;
 }
 
-export function rollEquipment(dice: Dice, claimedKinds: readonly ItemKind[]): string {
+export function rollEquipment(dice: Dice, claimedKinds: readonly ItemKind[], offset = 0): string {
   const rolled = dice.roll(equipmentSides);
   lookupEquipment(rolled);
-  const item = pickAllowed(equipmentTable, rolled, (candidate) => {
-    const kind = equipmentKind(candidate);
-    return kind === undefined || !claimedKinds.includes(kind);
-  });
+  const item = pickAllowed(
+    equipmentTable,
+    rolled,
+    (candidate) => {
+      const kind = equipmentKind(candidate);
+      return kind === undefined || !claimedKinds.includes(kind);
+    },
+    offset,
+  );
   if (item === undefined) throw new Error("equipment table has no allowed entry");
   return item;
 }
