@@ -57,6 +57,15 @@ describe("nickname clashes", () => {
     expect(rollNickname("the Mighty", abilitiesWith({ strength: 1 }))).toBe("the Mighty");
   });
 
+  it("replaces the Bull and the Bear at Strength 0 and keeps them at Strength +1", () => {
+    for (const nickname of ["the Bull", "the Bear"]) {
+      expect(nicknameRules[nickname]).toEqual({ needs: "strength" });
+      expect(rollNickname(nickname, neutral)).not.toBe(nickname);
+      expect(rollNickname(nickname, abilitiesWith({ strength: 1 }))).toBe(nickname);
+    }
+    expect(nicknameRules["the Boar"]).toBeUndefined();
+  });
+
   it("checks agility and intelligence nicknames against their own ability", () => {
     expect(rollNickname("the Swift", abilitiesWith({ strength: 1 }))).not.toBe("the Swift");
     expect(rollNickname("the Swift", abilitiesWith({ agility: 1 }))).toBe("the Swift");
@@ -106,6 +115,15 @@ describe("feature clashes", () => {
     }
   });
 
+  it("does not pick the war-banner mane gesture after a hair feature", () => {
+    expect(slotOf("female", "Habit", "tosses their mane like a war-banner")).toBe("hair");
+    const dice = scriptedDice([1, 7, 10, 2]);
+    const [first, second] = rollFeatures(dice, "female", neutral);
+    expect(slotOf("female", first?.category ?? "", first?.feature ?? "")).toBe("hair");
+    expect(second?.feature).not.toBe("tosses their mane like a war-banner");
+    expect(dice.consumed()).toBe(4);
+  });
+
   it("keeps a garment feature when the trade goods are not clothing", () => {
     const claims = occupationClaims(occupationNamed("Alchemist"));
     const [first] = rollFeatures(scriptedDice([5, 6, 1, 1]), "male", neutral, claims.slots);
@@ -132,6 +150,29 @@ describe("equipment clashes", () => {
     );
   });
 
+  it("never rolls a lamp-oil flask for a Torch-Bearer or an Oil Merchant but can for a Perfumer", () => {
+    const flaskRolls = equipmentTable
+      .map((item, index) => (equipmentKind(item) === "lamp-oil" ? index + 1 : 0))
+      .filter((roll) => roll > 0);
+    expect(flaskRolls).toHaveLength(3);
+    for (const name of ["Torch-Bearer", "Oil Merchant"]) {
+      const claims = occupationClaims(occupationNamed(name));
+      expect(claims.itemKinds).toContain("lamp-oil");
+      for (const roll of flaskRolls) {
+        expect(equipmentKind(rollEquipment(scriptedDice([roll]), claims.itemKinds) ?? "")).not.toBe(
+          "lamp-oil",
+        );
+      }
+    }
+    const perfumer = occupationClaims(occupationNamed("Perfumer"));
+    expect(perfumer.itemKinds).not.toContain("lamp-oil");
+    for (const roll of flaskRolls) {
+      expect(rollEquipment(scriptedDice([roll]), perfumer.itemKinds)).toBe(
+        equipmentTable[roll - 1],
+      );
+    }
+  });
+
   it("tags the equipment kinds the brief names", () => {
     const counts = new Map<string, number>();
     for (const item of equipmentTable) {
@@ -146,6 +187,7 @@ describe("equipment clashes", () => {
       waterskin: 2,
       "oil-lamp": 3,
       manacles: 4,
+      "lamp-oil": 3,
     });
   });
 
@@ -154,7 +196,7 @@ describe("equipment clashes", () => {
       occupationTable.filter((row) => pick(row) !== undefined).map((row) => row.name);
     expect(tagged((row) => row.tradeGoodsSlot)).toHaveLength(7);
     expect(tagged((row) => row.weaponKind)).toHaveLength(6);
-    expect(tagged((row) => row.tradeGoodsKind)).toHaveLength(7);
+    expect(tagged((row) => row.tradeGoodsKind)).toHaveLength(9);
   });
 });
 
