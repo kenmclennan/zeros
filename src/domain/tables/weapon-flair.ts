@@ -26,8 +26,9 @@ export const weaponFamilyLabels: Readonly<Record<WeaponFamily, readonly string[]
     "Pick (club)",
   ],
   spears: ["Spear", "Javelin"],
-  missile: ["Sling", "Bow (short)"],
+  missile: ["Bow (short)"],
   oddments: [
+    "Sling",
     "Razor (dagger)",
     "Net (club)",
     "Stylus (dart)",
@@ -38,6 +39,10 @@ export const weaponFamilyLabels: Readonly<Record<WeaponFamily, readonly string[]
     "Awl (dagger)",
     "Club (torch)",
   ],
+};
+
+export const weaponAmmunitionNouns: Readonly<Record<string, string>> = {
+  "Bow (short)": "arrows",
 };
 
 export const weaponPartTables: Readonly<

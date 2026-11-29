@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import {
   occupationTable,
   rollZero,
+  weaponAmmunitionNouns,
   weaponFamily,
   weaponFamilyLabels,
   weaponHistory,
@@ -76,6 +77,25 @@ describe("weapon flair rolls", () => {
 
   it("picks History with the second die 5", () => {
     expect(flairFor("Staff", [4, 5, 1])).toBe("pried from a dead temple guard's grip");
+  });
+
+  it("gives every missile weapon an ammunition noun", () => {
+    for (const label of weaponFamilyLabels.missile) {
+      expect(weaponAmmunitionNouns[label], label).toBeTypeOf("string");
+    }
+  });
+
+  it("gives a sling an oddments or history detail, never a missile one", () => {
+    expect(weaponFamily("Sling")).toBe("oddments");
+    expect(flairFor("Sling", [2, 1, 3])).toBe("worn smooth by a lifetime of use");
+    expect(flairFor("Sling", [2, 2, 3])).toBe("dug from a barrow mound");
+  });
+
+  it("prints arrows rather than missiles on a short bow", () => {
+    expect(flairFor("Bow (short)", [2, 3, 3])).toBe("arrows that whistle in flight");
+    for (let entry = 1; entry <= 20; entry++) {
+      expect(flairFor("Bow (short)", [2, 3, entry])).not.toMatch(/missiles/);
+    }
   });
 
   it("picks Oddments or History for an oddments weapon", () => {
