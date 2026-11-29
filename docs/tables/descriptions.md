@@ -51,19 +51,19 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | d20 | Feature                                   | Implies | Slot  |
 | --- | ----------------------------------------- | ------- | ----- |
 | 1   | a shaggy black beard up to the eyes       |         | beard |
-| 2   | drooping mustaches over a rat-trap mouth  |         | beard |
+| 2   | drooping moustaches over a rat-trap mouth |         | beard |
 | 3   | a beard sweeping the chest                |         | beard |
 | 4   | a curled blue-black beard                 |         | beard |
 | 5   | a beard striped white like a badger's     |         | beard |
-| 6   | bristling black mustaches                 |         | beard |
-| 7   | a thin, cruel mustache                    |         | beard |
+| 6   | bristling black moustaches                |         | beard |
+| 7   | a thin, cruel moustache                   |         | beard |
 | 8   | a beard half singed away                  |         | beard |
 | 9   | a chin tattooed with blue lines           |         |       |
 | 10  | brows grown into one bar                  |         |       |
 | 11  | a forked and braided beard                |         | beard |
 | 12  | heavy, beetling brows                     |         |       |
 | 13  | a beard knotted with bone beads           |         | beard |
-| 14  | a pointed, oiled mustache                 |         | beard |
+| 14  | a pointed, oiled moustache                |         | beard |
 | 15  | a beard plaited with tiny bronze bells    |         | beard |
 | 16  | brows waxed into upswept horns            |         |       |
 | 17  | a smooth, beardless face                  |         | beard |
@@ -258,7 +258,7 @@ The Slot column names the body part or thing a feature describes. A feature is r
 | 6   | spits before speaking                            |         |       |
 | 7   | counts coins over and over                       |         |       |
 | 8   | bellows drinking songs                           |         | voice |
-| 9   | always sniffs their food before eating           |         |       |
+| 9   | sniffs every meal before eating                  |         |       |
 | 10  | preens and poses whenever anyone looks           |         |       |
 | 11  | makes the horned sign against evil at every oath |         |       |
 | 12  | talks to a pet rat                               |         |       |
@@ -502,25 +502,25 @@ The Slot column names the body part or thing a feature describes. A feature is r
 
 ### Female 10. Habit
 
-| d20 | Feature                                | Implies | Slot  |
-| --- | -------------------------------------- | ------- | ----- |
-| 1   | chews a sliver of resin                |         |       |
-| 2   | tosses their mane like a war-banner    |         |       |
-| 3   | hums old cradle-songs                  |         | voice |
-| 4   | mutters charms under the breath        |         | voice |
-| 5   | never sits with their back to a door   |         |       |
-| 6   | snarls at anyone who stands too close  |         |       |
-| 7   | haggles over everything                |         |       |
-| 8   | counts and recounts coins              |         |       |
-| 9   | always sniffs their food before eating |         |       |
-| 10  | spits for luck                         |         |       |
-| 11  | tells fortunes unasked                 |         |       |
-| 12  | keeps one hand hidden in a sleeve      |         |       |
-| 13  | whistles at handsome strangers         |         |       |
-| 14  | touches an amulet when afraid          |         |       |
-| 15  | sings battle-hymns of forgotten kings  |         | voice |
-| 16  | talks to the dead                      |         |       |
-| 17  | hoards scraps of food                  |         |       |
-| 18  | wakes at the slightest sound           |         |       |
-| 19  | gossips endlessly                      |         |       |
-| 20  | reads omens in every bird's flight     |         |       |
+| d20 | Feature                               | Implies | Slot  |
+| --- | ------------------------------------- | ------- | ----- |
+| 1   | chews a sliver of resin               |         |       |
+| 2   | tosses their mane like a war-banner   |         |       |
+| 3   | hums old cradle-songs                 |         | voice |
+| 4   | mutters charms under the breath       |         | voice |
+| 5   | never sits with their back to a door  |         |       |
+| 6   | snarls at anyone who stands too close |         |       |
+| 7   | haggles over everything               |         |       |
+| 8   | counts and recounts coins             |         |       |
+| 9   | sniffs every meal before eating       |         |       |
+| 10  | spits for luck                        |         |       |
+| 11  | tells fortunes unasked                |         |       |
+| 12  | keeps one hand hidden in a sleeve     |         |       |
+| 13  | whistles at handsome strangers        |         |       |
+| 14  | touches an amulet when afraid         |         |       |
+| 15  | sings battle-hymns of forgotten kings |         | voice |
+| 16  | talks to the dead                     |         |       |
+| 17  | hoards scraps of food                 |         |       |
+| 18  | wakes at the slightest sound          |         |       |
+| 19  | gossips endlessly                     |         |       |
+| 20  | reads omens in every bird's flight    |         |       |

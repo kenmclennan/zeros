@@ -327,7 +327,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Street Bravo",
     weapon: "Club (brass knuckles)",
     fightsAs: "Club",
-    tradeGoods: "Bag of other men's teeth",
+    tradeGoods: "Bag of knocked-out teeth",
   },
   {
     from: 57,
@@ -415,7 +415,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Copper Miner",
     weapon: "Pick (club)",
     fightsAs: "Club",
-    tradeGoods: "Clay oil lamp shaped like a squatting toad, light spilling from its bulging eyes",
+    tradeGoods: "Clay oil lamp shaped like a squatting toad, with bulging eyes",
     tradeGoodsKind: "oil-lamp",
   },
   {
@@ -516,7 +516,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Noble's Bastard",
     weapon: "Short sword",
     fightsAs: "Short sword",
-    tradeGoods: "Jeweled peacock brooch (worth 10 gp)",
+    tradeGoods: "Jewelled peacock brooch (worth 10 gp)",
   },
   {
     from: 80,

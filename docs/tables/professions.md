@@ -41,7 +41,7 @@ Ken's d100 sword-and-sorcery occupation table. The bracketed weapon is the stand
 | 53 | Temple Scribe | Stylus (dart) | Scroll of omens in a bone tube |
 | 54 | Thief of the Bazaar | Dagger | Small locked coffer that rattles |
 | 55 | Tomb-Robber | Pick (handaxe) | 50' rope knotted every arm's length |
-| 56 | Street Bravo | Club (brass knuckles) | Bag of other men's teeth |
+| 56 | Street Bravo | Club (brass knuckles) | Bag of knocked-out teeth |
 | 57 | Urchin of the Bazaar | Stick (club) | Begging bowl made from a turtle shell |
 | 58 | Vintner | Club | Jug of purple wine thick as blood |
 | 59 | Water-Bearer | Club | Large clay jar sealed with a goddess's face |
@@ -52,7 +52,7 @@ Ken's d100 sword-and-sorcery occupation table. The bracketed weapon is the stand
 | 64 | Beast Trainer | Whip | Trained monkey in a little red vest |
 | 65 | Brickmaker | Club | Mud brick stamped with a king's name |
 | 66 | Caravan Guard | Spear | Bag of spices that make the eyes water |
-| 67 | Copper Miner | Pick (club) | Clay oil lamp shaped like a squatting toad, light spilling from its bulging eyes |
+| 67 | Copper Miner | Pick (club) | Clay oil lamp shaped like a squatting toad, with bulging eyes |
 | 68 | Headsman | Executioner's sword (two-handed sword) | Hideous mask with a grinning iron jaw |
 | 69 | Tracker | Bow (short) | Hyena pelt, head still attached |
 | 70 | Dune Nomad | Spear | Waterskin hung with blue tassels |
@@ -64,7 +64,7 @@ Ken's d100 sword-and-sorcery occupation table. The bracketed weapon is the stand
 | 76 | Lotus Cult Novice | Dagger | Pouch of glittering blue lotus dust |
 | 77 | Street Seller | Dagger | Basket of honeyed dates |
 | 78 | Mason's Apprentice | Hammer | 3 bronze spikes |
-| 79 | Noble's Bastard | Short sword | Jeweled peacock brooch (worth 10 gp) |
+| 79 | Noble's Bastard | Short sword | Jewelled peacock brooch (worth 10 gp) |
 | 80 | Oil Merchant | Club | Amphora of lamp oil sealed with pitch |
 | 81 | Litter Bearer | Staff | Silk veil scented with jasmine |
 | 82 | Perfumer | Dagger | Bottle of oil that smells of crushed roses |
