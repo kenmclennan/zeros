@@ -110,7 +110,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Desert Nomad",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Water skin of tanned gazelle-hide",
+    tradeGoods: "Waterskin of tanned gazelle-hide",
   },
   {
     from: 21,
@@ -198,7 +198,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Physician",
     weapon: "Staff",
     fightsAs: "Staff",
-    tradeGoods: "1d3 doses of healing salve (1 hp each)",
+    tradeGoods: "1d3 doses of healing salve (1 hp a dose)",
   },
   {
     from: 36,
@@ -396,7 +396,7 @@ export const occupationTable: readonly OccupationRow[] = [
     from: 67,
     to: 67,
     name: "Copper Miner",
-    weapon: "Pick (as club)",
+    weapon: "Pick (club)",
     fightsAs: "Club",
     tradeGoods: "Clay oil lamp shaped like a squatting toad, light spilling from its bulging eyes",
   },
@@ -404,7 +404,7 @@ export const occupationTable: readonly OccupationRow[] = [
     from: 68,
     to: 68,
     name: "Headsman",
-    weapon: "Executioners Sword (2H)",
+    weapon: "Executioner's sword (two-handed sword)",
     fightsAs: "Two-handed sword",
     tradeGoods: "Hideous mask with a grinning iron jaw",
   },
@@ -422,7 +422,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Dune Nomad",
     weapon: "Spear",
     fightsAs: "Spear",
-    tradeGoods: "Water skin hung with blue tassels",
+    tradeGoods: "Waterskin hung with blue tassels",
   },
   {
     from: 71,
@@ -446,7 +446,7 @@ export const occupationTable: readonly OccupationRow[] = [
     name: "Foreign Mercenary",
     weapon: "Longsword",
     fightsAs: "Longsword",
-    tradeGoods: "Hide armor of patched crocodile-skin",
+    tradeGoods: "Hide armour of patched crocodile-skin",
   },
   {
     from: 74,

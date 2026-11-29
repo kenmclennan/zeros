@@ -37,9 +37,9 @@ describe("card", () => {
   it("singular dose", () => {
     const one = card({}, [physicianRow, 1, 1, 1, 1, 1, 1, 1, 1, 1, 100, 1]);
     expect(one.text).toContain("Trade goods: ");
-    expect(one.text).toContain("Trade goods: 1 dose of healing salve (1 hp each)");
+    expect(one.text).toContain("Trade goods: 1 dose of healing salve (1 hp a dose)");
     expect(one.zero.occupation.tradeGoods).toContain("1 dose of");
     const two = card({}, [physicianRow, 1, 1, 1, 1, 1, 1, 1, 1, 1, 100, 2]);
-    expect(two.text).toContain("Trade goods: 2 doses of healing salve (1 hp each)");
+    expect(two.text).toContain("Trade goods: 2 doses of healing salve (1 hp a dose)");
   });
 });

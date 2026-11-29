@@ -16,7 +16,7 @@ Ken's d100 sword-and-sorcery occupation table. The bracketed weapon is the stand
 | 16 | Charlatan | Dagger | Vial of "miracle elixir" |
 | 17 | Entertainer (Dancer/Actor) | Dagger | Painted mask of a leering demon |
 | 18-19 | Cultist of the Serpent | Curved dagger | Black lotus blossoms |
-| 20 | Desert Nomad | Spear | Water skin of tanned gazelle-hide |
+| 20 | Desert Nomad | Spear | Waterskin of tanned gazelle-hide |
 | 21 | Escaped Captive | Club | Broken manacles |
 | 22-23 | Fisher from the Delta | Net (club) | Jar of salted eels |
 | 24-25 | Herbalist | Knife (dagger) | Bundle of dried herbs tied with red thread |
@@ -27,7 +27,7 @@ Ken's d100 sword-and-sorcery occupation table. The bracketed weapon is the stand
 | 32 | Oracle | Dagger | Black sheep with gilded horns |
 | 33 | Outlaw | Short sword | Hooded cloak patched from stolen silks |
 | 34 | Philosopher | Staff | Wax tablet & bronze stylus |
-| 35 | Physician | Staff | 1d3 doses of healing salve (1 hp each) |
+| 35 | Physician | Staff | 1d3 doses of healing salve (1 hp a dose) |
 | 36-37 | Pit-Fighter | Short sword | Silver ring shaped like a coiled scorpion |
 | 38-39 | Porter | Club | Reed basket big enough to hide in |
 | 40-41 | Potter | Dagger | Clay jug painted with leaping fish |
@@ -52,13 +52,13 @@ Ken's d100 sword-and-sorcery occupation table. The bracketed weapon is the stand
 | 64 | Beast Trainer | Whip | Trained monkey in a little red vest |
 | 65 | Brickmaker | Club | Mud brick stamped with a king's name |
 | 66 | Caravan Guard | Spear | Bag of spices that make the eyes water |
-| 67 | Copper Miner | Pick (as club) | Clay oil lamp shaped like a squatting toad, light spilling from its bulging eyes |
-| 68 | Headsman | Executioners Sword (2H) | Hideous mask with a grinning iron jaw |
+| 67 | Copper Miner | Pick (club) | Clay oil lamp shaped like a squatting toad, light spilling from its bulging eyes |
+| 68 | Headsman | Executioner's sword (two-handed sword) | Hideous mask with a grinning iron jaw |
 | 69 | Tracker | Bow (short) | Hyena pelt, head still attached |
-| 70 | Dune Nomad | Spear | Water skin hung with blue tassels |
+| 70 | Dune Nomad | Spear | Waterskin hung with blue tassels |
 | 71 | Farmer (Barley) | Pitchfork (spear) | Sack of barley with a mouse in it |
 | 72 | Fisher of the Reeds | Spear | Reed basket of dried river-crabs |
-| 73 | Foreign Mercenary | Longsword | Hide armor of patched crocodile-skin |
+| 73 | Foreign Mercenary | Longsword | Hide armour of patched crocodile-skin |
 | 74 | Mourner | Club | Torn mourning clothes smeared with ash |
 | 75 | Idol Carver | Chisel (dagger) | Small idol of basalt |
 | 76 | Lotus Cult Novice | Dagger | Pouch of glittering blue lotus dust |

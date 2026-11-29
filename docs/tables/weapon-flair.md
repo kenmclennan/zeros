@@ -6,8 +6,8 @@ Roll 1d6. On a 1 the weapon is nicknamed: roll 1d20 on Nickname. On a 2-6 it get
 
 Each occupation's weapon belongs to one family:
 
-- Blades: Dagger, Scimitar (longsword), Curved dagger, Knife (dagger), Short sword, Executioners Sword (2H), Longsword
-- Hafted: Staff, Axe, Hammer (club), Club, Hammer, Pick (handaxe), Stick (club), Pick (as club)
+- Blades: Dagger, Scimitar (longsword), Curved dagger, Knife (dagger), Short sword, Executioner's sword (two-handed sword), Longsword
+- Hafted: Staff, Axe, Hammer (club), Club, Hammer, Pick (handaxe), Stick (club), Pick (club)
 - Spears: Spear, Javelin
 - Missile: Sling, Bow (short)
 - Oddments: Razor (dagger), Net (club), Stylus (dart), Club (brass knuckles), Whip, Pitchfork (spear), Chisel (dagger), Awl (dagger), Club (torch)

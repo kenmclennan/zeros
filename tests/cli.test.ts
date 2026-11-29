@@ -42,7 +42,7 @@ Attack: melee -1, missile -1
 Saves: Ref -1  Fort -1  Will +0
 Lucky roll: 29 (+0) Raised in a caravanserai: Number of languages
 Weapon: Longsword, 1d8; called "the Gods' Own Luck"
-Trade goods: Hide armor of patched crocodile-skin
+Trade goods: Hide armour of patched crocodile-skin
 Equipment: Horn banded in brass
 Copper: 37
 Languages: Common +1 extra (reads and writes)
