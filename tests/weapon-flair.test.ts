@@ -76,7 +76,7 @@ describe("weapon flair rolls", () => {
   });
 
   it("picks History with the second die 5", () => {
-    expect(flairFor("Staff", [4, 5, 1])).toBe("pried from a dead temple guard's grip");
+    expect(flairFor("Staff", [4, 5, 1])).toBe("lifted from a sleeping temple guard");
   });
 
   it("gives every missile weapon an ammunition noun", () => {
@@ -88,7 +88,7 @@ describe("weapon flair rolls", () => {
   it("gives a sling an oddments or history detail, never a missile one", () => {
     expect(weaponFamily("Sling")).toBe("oddments");
     expect(flairFor("Sling", [2, 1, 3])).toBe("worn smooth by a lifetime of use");
-    expect(flairFor("Sling", [2, 2, 3])).toBe("dug from a barrow mound");
+    expect(flairFor("Sling", [2, 2, 3])).toBe("taken from a barrow-king's hoard");
   });
 
   it("prints arrows rather than missiles on a short bow", () => {
@@ -100,7 +100,7 @@ describe("weapon flair rolls", () => {
 
   it("picks Oddments or History for an oddments weapon", () => {
     expect(flairFor("Whip", [2, 1, 3])).toBe("worn smooth by a lifetime of use");
-    expect(flairFor("Whip", [2, 2, 3])).toBe("dug from a barrow mound");
+    expect(flairFor("Whip", [2, 2, 3])).toBe("taken from a barrow-king's hoard");
   });
 
   it("asks the dice in the stated sides", () => {
